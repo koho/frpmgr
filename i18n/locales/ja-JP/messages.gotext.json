@@ -788,6 +788,11 @@
             "translation": "メタデータ"
         },
         {
+            "id": "Metrics Server",
+            "message": "Metrics Server",
+            "translation": "メトリクスサーバー"
+        },
+        {
             "id": "UDP Packet Size",
             "message": "UDP Packet Size",
             "translation": "UDPパケットサイズ"
@@ -806,6 +811,11 @@
             "id": "Skip certificate verification",
             "message": "Skip certificate verification",
             "translation": "証明書の検証をスキップする"
+        },
+        {
+            "id": "Reset",
+            "message": "Reset",
+            "translation": "リセット"
         },
         {
             "id": "Token file is required.",

@@ -90,6 +90,12 @@ type ClientCommon struct {
 	AdminPwd                  string       `ini:"admin_pwd,omitempty"`
 	AdminTLS                  v1.TLSConfig `ini:"-"`
 	AssetsDir                 string       `ini:"assets_dir,omitempty"`
+	MetricsServerAddr         string       `ini:"-"`
+	MetricsServerPort         int          `ini:"-"`
+	MetricsServerUser         string       `ini:"-"`
+	MetricsServerPassword     string       `ini:"-"`
+	MetricsServerPprofEnable  bool         `ini:"-"`
+	MetricsServerTLS          v1.TLSConfig `ini:"-"`
 	PoolCount                 int          `ini:"pool_count,omitempty"`
 	DNSServer                 string       `ini:"dns_server,omitempty"`
 	Protocol                  string       `ini:"protocol,omitempty"`
@@ -450,6 +456,12 @@ func (conf *ClientConfig) Complete(read bool) {
 		conf.PprofEnable = false
 	}
 	conf.AutoDelete = conf.AutoDelete.Complete()
+	if conf.MetricsServerPort == 0 {
+		conf.MetricsServerUser = ""
+		conf.MetricsServerPassword = ""
+		conf.MetricsServerPprofEnable = false
+		conf.MetricsServerTLS = v1.TLSConfig{}
+	}
 	if !conf.TCPMux {
 		conf.TCPMuxKeepaliveInterval = 0
 	}
