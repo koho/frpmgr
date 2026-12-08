@@ -434,10 +434,22 @@ func (cd *EditClientDialog) advancedConfPage() TabPage {
 						},
 					},
 					VSpacer{Size: 4},
-					LinkLabel{
-						Text: fmt.Sprintf("<a>%s</a>", i18n.SprintfEllipsis("Metadata")),
-						OnLinkActivated: func(link *walk.LinkLabelLink) {
-							NewAttributeDialog(i18n.Sprintf("Metadata"), &cd.binder.Metas).Run(cd.Form())
+					Composite{
+						Layout: HBox{MarginsZero: true},
+						Children: []Widget{
+							LinkLabel{
+								Text: fmt.Sprintf("<a>%s</a>", i18n.SprintfEllipsis("Metadata")),
+								OnLinkActivated: func(link *walk.LinkLabelLink) {
+									NewAttributeDialog(i18n.Sprintf("Metadata"), &cd.binder.Metas).Run(cd.Form())
+								},
+							},
+							HSpacer{Size: 6},
+							LinkLabel{
+								Text: fmt.Sprintf("<a>%s</a>", i18n.SprintfEllipsis("Metrics Server")),
+								OnLinkActivated: func(link *walk.LinkLabelLink) {
+									cd.metricsServerDialog().Run(cd.Form())
+								},
+							},
 						},
 					},
 				},
@@ -538,6 +550,95 @@ func (cd *EditClientDialog) advancedOIDCDialog() Dialog {
 	)
 	dlg.MinSize = Size{Width: 370}
 	dlg.FixedSize = true
+	return dlg
+}
+
+func (cd *EditClientDialog) metricsServerDialog() Dialog {
+	var widgets [7]*walk.LineEdit
+	var portEdit *walk.NumberEdit
+	var pprofCheckBox *walk.CheckBox
+	metricsEnabled := Bind("metricsPort.Value > 0")
+	dlg := NewBasicDialog(nil, i18n.Sprintf("Metrics Server"),
+		loadIcon(res.IconEditDialog, 32),
+		DataBinder{DataSource: cd.binder}, nil,
+		GroupBox{
+			Title:  i18n.Sprintf("Basic"),
+			Layout: Grid{Columns: 2},
+			Children: []Widget{
+				Label{Text: i18n.SprintfColon("Admin Address")},
+				Composite{
+					Layout: HBox{MarginsZero: true},
+					Children: []Widget{
+						LineEdit{
+							AssignTo:      &widgets[0],
+							Text:          Bind("MetricsServerAddr"),
+							StretchFactor: 2,
+							CueBanner:     "127.0.0.1",
+						},
+						Label{Text: ":"},
+						NumberEdit{
+							AssignTo: &portEdit,
+							Name:     "metricsPort",
+							Value:    Bind("MetricsServerPort"),
+							MinValue: 0,
+							MaxValue: 65535,
+							MinSize:  Size{Width: 70},
+						},
+					},
+				},
+				Label{Enabled: metricsEnabled, Text: i18n.SprintfColon("User")},
+				LineEdit{
+					AssignTo: &widgets[1],
+					Enabled:  metricsEnabled,
+					Text:     Bind("MetricsServerUser"),
+				},
+				Label{Enabled: metricsEnabled, Text: i18n.SprintfColon("Password")},
+				LineEdit{
+					AssignTo:     &widgets[2],
+					Enabled:      metricsEnabled,
+					Text:         Bind("MetricsServerPassword"),
+					PasswordMode: true,
+				},
+				CheckBox{
+					AssignTo:   &pprofCheckBox,
+					Enabled:    metricsEnabled,
+					Text:       "Pprof",
+					Checked:    Bind("MetricsServerPprofEnable"),
+					ColumnSpan: 2,
+				},
+			},
+		},
+		GroupBox{
+			Title:   "TLS",
+			Layout:  Grid{Columns: 2},
+			Enabled: metricsEnabled,
+			Children: []Widget{
+				Label{Text: i18n.SprintfColon("Host Name")},
+				LineEdit{AssignTo: &widgets[3], Text: Bind("MetricsServerTLS.ServerName")},
+				Label{Text: i18n.SprintfColon("Certificate")},
+				NewBrowseLineEdit(&widgets[4], true, true, Bind("MetricsServerTLS.CertFile"),
+					i18n.Sprintf("Select Certificate File"), res.FilterCert, true),
+				Label{Text: i18n.SprintfColon("Certificate Key")},
+				NewBrowseLineEdit(&widgets[5], true, true, Bind("MetricsServerTLS.KeyFile"),
+					i18n.Sprintf("Select Certificate Key File"), res.FilterKey, true),
+				Label{Text: i18n.SprintfColon("Trusted CA")},
+				NewBrowseLineEdit(&widgets[6], true, true, Bind("MetricsServerTLS.TrustedCaFile"),
+					i18n.Sprintf("Select Trusted CA File"), res.FilterCert, true),
+			},
+		},
+		VSpacer{Size: 4},
+	)
+	dlg.MinSize = Size{Width: 370}
+	dlg.FixedSize = true
+	buttons := dlg.Children[len(dlg.Children)-1].(Composite)
+	buttons.Children = append([]Widget{PushButton{Text: i18n.Sprintf("Reset"), OnClicked: func() {
+		for _, widget := range widgets {
+			widget.SetText("")
+		}
+		portEdit.SetValue(0)
+		pprofCheckBox.SetChecked(false)
+	}}}, buttons.Children...)
+	dlg.Children[len(dlg.Children)-1] = buttons
 	return dlg
 }
 

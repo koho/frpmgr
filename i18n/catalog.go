@@ -43,21 +43,21 @@ func init() {
 }
 
 var messageKeyToIndex = map[string]int{
-	"%d Files, %s":                               258,
+	"%d Files, %s":                               260,
 	"%d succeeded, %d failed.":                   61,
-	"%s Properties":                              264,
-	"* Support batch import, one link per line.": 296,
-	"A selection is required.":                   311,
+	"%s Properties":                              266,
+	"* Support batch import, one link per line.": 298,
+	"A selection is required.":                   313,
 	"About":                                      10,
 	"Absolute":                                   94,
 	"Add":                                        22,
-	"Add FTP":                                    273,
-	"Add HTTP File Server":                       275,
-	"Add Proxy Server":                           277,
-	"Add Remote Desktop":                         269,
-	"Add SSH":                                    271,
-	"Add VNC":                                    270,
-	"Add Web":                                    272,
+	"Add FTP":                                    275,
+	"Add HTTP File Server":                       277,
+	"Add Proxy Server":                           279,
+	"Add Remote Desktop":                         271,
+	"Add SSH":                                    273,
+	"Add VNC":                                    272,
+	"Add Web":                                    274,
 	"Additional Scopes":                          80,
 	"Admin":                                      87,
 	"Admin Address":                              88,
@@ -65,112 +65,112 @@ var messageKeyToIndex = map[string]int{
 	"Advanced Options":                           101,
 	"All":                                        42,
 	"All Files":                                  3,
-	"Allow Users":                                151,
+	"Allow Users":                                153,
 	"An error occurred while checking for a software update.": 16,
-	"Annotations": 139,
+	"Annotations": 141,
 	"Are you sure that you want to delete these %d configs?":  60,
-	"Are you sure that you want to delete these %d proxies?":  288,
-	"Are you sure that you want to disable these %d proxies?": 292,
+	"Are you sure that you want to delete these %d proxies?":  290,
+	"Are you sure that you want to disable these %d proxies?": 294,
 	"Are you sure you would like to delete config \"%s\"?":    57,
-	"Are you sure you would like to delete proxy \"%s\"?":     286,
-	"Are you sure you would like to disable proxy \"%s\"?":    290,
-	"Are you sure you would like to stop config \"%s\"?":      227,
+	"Are you sure you would like to delete proxy \"%s\"?":     288,
+	"Are you sure you would like to disable proxy \"%s\"?":    292,
+	"Are you sure you would like to stop config \"%s\"?":      229,
 	"Assets":                          90,
 	"Audience":                        77,
 	"Auth":                            69,
 	"Auth Method":                     70,
-	"Auto":                            164,
+	"Auto":                            166,
 	"Auto Delete":                     93,
-	"Automatically check for updates": 248,
-	"Bandwidth":                       162,
+	"Automatically check for updates": 250,
+	"Bandwidth":                       164,
 	"Basic":                           64,
-	"Behavior":                        212,
-	"Bind Address":                    152,
-	"Bind Port":                       153,
-	"Bind port is required.":          196,
+	"Behavior":                        214,
+	"Bind Address":                    154,
+	"Bind Port":                       155,
+	"Bind port is required.":          198,
 	"Built on: %s":                    2,
 	"Cancel":                          19,
 	"Certificate":                     114,
 	"Certificate Files":               5,
 	"Certificate Key":                 116,
-	"Change Password":                 236,
-	"Check Interval":                  191,
-	"Check Timeout":                   190,
-	"Check Type":                      189,
+	"Change Password":                 238,
+	"Check Interval":                  193,
+	"Check Timeout":                   192,
+	"Check Type":                      191,
 	"Check for updates":               13,
 	"Checking for updates":            12,
 	"Clear All":                       24,
-	"Client":                          161,
+	"Client":                          163,
 	"Common Only":                     43,
-	"Compression":                     168,
-	"Config already exists":           134,
+	"Compression":                     170,
+	"Config already exists":           136,
 	"Config already removed":          31,
 	"Configuration":                   27,
 	"Configuration Files":             4,
 	"Connection":                      99,
-	"Copy":                            207,
-	"Copy Access Address":             282,
+	"Copy":                            209,
+	"Copy Access Address":             284,
 	"Copy Share Link":                 48,
-	"Copy Value":                      265,
+	"Copy Value":                      267,
 	"Create a Copy":                   41,
-	"Created":                         262,
-	"Custom Domains":                  157,
-	"Custom domains and subdomain should have at least one of these set.": 206,
+	"Created":                         264,
+	"Custom Domains":                  159,
+	"Custom domains and subdomain should have at least one of these set.": 208,
 	"Days":                          86,
-	"Default":                       165,
-	"Defaults":                      249,
+	"Default":                       167,
+	"Defaults":                      251,
 	"Delete":                        23,
 	"Delete %d configs":             59,
-	"Delete %d proxies":             287,
+	"Delete %d proxies":             289,
 	"Delete %s configs":             30,
 	"Delete Date":                   96,
 	"Delete Days":                   97,
 	"Delete config \"%s\"":          56,
-	"Delete proxy \"%s\"":           285,
+	"Delete proxy \"%s\"":           287,
 	"Dial Timeout":                  103,
-	"Disable":                       278,
-	"Disable %d proxies":            291,
-	"Disable Assisted Addresses":    169,
+	"Disable":                       280,
+	"Disable %d proxies":            293,
+	"Disable Assisted Addresses":    171,
 	"Disable auto-start at boot":    126,
 	"Disable custom first byte":     120,
-	"Disable proxy \"%s\"":          289,
-	"Domains":                       279,
+	"Disable proxy \"%s\"":          291,
+	"Domains":                       281,
 	"Down":                          36,
-	"Download":                      299,
+	"Download":                      301,
 	"Download updates":              11,
 	"Edit":                          33,
 	"Edit Client - %s":              63,
-	"Edit Proxy - %s":               138,
-	"Enable":                        293,
-	"Encryption":                    167,
-	"Enter Administration Password": 302,
-	"Enter Password":                300,
-	"Error":                         266,
-	"Error message":                 283,
+	"Edit Proxy - %s":               140,
+	"Enable":                        295,
+	"Encryption":                    169,
+	"Enter Administration Password": 304,
+	"Enter Password":                302,
+	"Error":                         268,
+	"Error message":                 285,
 	"Exit after login failure":      125,
 	"Export All Configs to ZIP":     49,
-	"External Address":              213,
-	"FRP Manager":                   295,
+	"External Address":              215,
+	"FRP Manager":                   297,
 	"FRP version: %s":               1,
-	"Failure Count":                 192,
-	"Fallback":                      170,
+	"Failure Count":                 194,
+	"Fallback":                      172,
 	"File":                          73,
-	"File Format":                   255,
+	"File Format":                   257,
 	"For FRP configuration documentation, please visit the FRP project page:": 15,
 	"For comments or to report bugs, please visit the project page:":          14,
-	"General":                                247,
-	"Group":                                  186,
-	"Group Key":                              187,
-	"HTTP File Server":                       274,
-	"HTTP Password":                          176,
-	"HTTP User":                              175,
-	"Health Check":                           188,
-	"Health check url is required.":          202,
+	"General":                                249,
+	"Group":                                  188,
+	"Group Key":                              189,
+	"HTTP File Server":                       276,
+	"HTTP Password":                          178,
+	"HTTP User":                              177,
+	"Health Check":                           190,
+	"Health check url is required.":          204,
 	"Heart Beats":                            81,
 	"Heartbeat":                              108,
 	"Host Name":                              113,
-	"Host Rewrite":                           177,
-	"Identifier":                             253,
+	"Host Rewrite":                           179,
+	"Identifier":                             255,
 	"Idle Timeout":                           105,
 	"Import Config":                          44,
 	"Import from Clipboard":                  46,
@@ -178,186 +178,188 @@ var messageKeyToIndex = map[string]int{
 	"Import from URL":                        45,
 	"Imported %d of %d configs.":             54,
 	"Interval":                               109,
-	"Invalid Input":                          304,
-	"Invalid local port.":                    201,
-	"Invalid remote port.":                   204,
-	"Item":                                   210,
-	"Keep Tunnel":                            166,
+	"Invalid Input":                          306,
+	"Invalid local port.":                    203,
+	"Invalid remote port.":                   206,
+	"Item":                                   212,
+	"Keep Tunnel":                            168,
 	"Keepalive":                              104,
 	"Key Files":                              6,
-	"Languages":                              237,
-	"Latest":                                 209,
+	"Languages":                              239,
+	"Latest":                                 211,
 	"Level":                                  84,
-	"Load Balance":                           185,
-	"Local Address":                          148,
-	"Local Directory":                        229,
-	"Local Path":                             182,
-	"Local Port":                             149,
-	"Local address is required.":             198,
-	"Local path is required.":                199,
-	"Locations":                              158,
+	"Load Balance":                           187,
+	"Local Address":                          150,
+	"Local Directory":                        231,
+	"Local Path":                             184,
+	"Local Port":                             151,
+	"Local address is required.":             200,
+	"Local path is required.":                201,
+	"Locations":                              160,
 	"Log":                                    83,
-	"Log Level":                              250,
-	"Log retention":                          251,
-	"Manual":                                 252,
+	"Log Level":                              252,
+	"Log retention":                          253,
+	"Manual":                                 254,
 	"Manual Settings":                        53,
-	"Master password":                        233,
+	"Master password":                        235,
 	"Max Days":                               85,
 	"Max Streams":                            107,
 	"Metadata":                               128,
-	"Modified":                               263,
+	"Metrics Server":                         129,
+	"Modified":                               265,
 	"Move":                                   34,
 	"Move Down":                              26,
 	"Move Up":                                25,
-	"Multiplexer":                            159,
+	"Multiplexer":                            161,
 	"NAT Discovery":                          47,
-	"NAT Type":                               211,
+	"NAT Type":                               213,
 	"Name":                                   20,
 	"New Client":                             62,
 	"New Config":                             52,
 	"New Configuration":                      28,
-	"New Proxy":                              137,
+	"New Proxy":                              139,
 	"New Version!":                           9,
-	"New master password":                    244,
-	"No":                                     215,
+	"New master password":                    246,
+	"No":                                     217,
 	"None":                                   71,
-	"Number of Proxies":                      256,
-	"Number of TCP Connections":              259,
-	"Number of UDP Connections":              260,
-	"Number out of allowed range":            307,
+	"Number of Proxies":                      258,
+	"Number of TCP Connections":              261,
+	"Number of UDP Connections":              262,
+	"Number out of allowed range":            309,
 	"OK":                                     18,
 	"Off":                                    112,
 	"On":                                     111,
 	"Open File":                              39,
-	"Open Log Folder":                        208,
-	"Open Port":                              231,
+	"Open Log Folder":                        210,
+	"Open Port":                              233,
 	"Other Options":                          92,
 	"Parameters":                             102,
-	"Passive Port Range":                     294,
+	"Passive Port Range":                     296,
 	"Password":                               89,
-	"Password is set.":                       246,
+	"Password is set.":                       248,
 	"Password mismatch":                      7,
-	"Password removed.":                      243,
+	"Password removed.":                      245,
 	"Please check and try again.":            8,
-	"Please enter a number from %.f to %.f.": 305,
-	"Please enter a number from %s to %s.":   306,
-	"Please enter the correct URL list.":     298,
-	"Please select one of the provided options.": 310,
-	"Plugin":                                 178,
-	"Plugin Name":                            179,
+	"Please enter a number from %.f to %.f.": 307,
+	"Please enter a number from %s to %s.":   308,
+	"Please enter the correct URL list.":     300,
+	"Please select one of the provided options.": 312,
+	"Plugin":                                 180,
+	"Plugin Name":                            181,
 	"Pool Count":                             106,
-	"Port":                                   230,
-	"Preferences":                            232,
+	"Port":                                   232,
+	"Preferences":                            234,
 	"Properties":                             50,
 	"Protocol":                               100,
-	"Proxy Protocol":                         163,
-	"Proxy Server":                           276,
-	"Proxy URL":                              131,
-	"Proxy already exists":                   193,
-	"Public Network":                         216,
-	"Quick Add":                              267,
-	"Random":                                 140,
-	"Re-enter password":                      245,
-	"Ready":                                  297,
+	"Proxy Protocol":                         165,
+	"Proxy Server":                           278,
+	"Proxy URL":                              132,
+	"Proxy already exists":                   195,
+	"Public Network":                         218,
+	"Quick Add":                              269,
+	"Random":                                 142,
+	"Re-enter password":                      247,
+	"Ready":                                  299,
 	"Relative":                               95,
-	"Remote Address":                         280,
-	"Remote Desktop":                         268,
-	"Remote Port":                            150,
-	"Request headers":                        142,
-	"Requires local port or plugin.":         197,
-	"Response headers":                       143,
-	"Retry Count":                            172,
-	"Retry Interval":                         174,
-	"Role":                                   144,
-	"Route User":                             160,
-	"Running":                                218,
+	"Remote Address":                         282,
+	"Remote Desktop":                         270,
+	"Remote Port":                            152,
+	"Request headers":                        144,
+	"Requires local port or plugin.":         199,
+	"Reset":                                  134,
+	"Response headers":                       145,
+	"Retry Count":                            174,
+	"Retry Interval":                         176,
+	"Role":                                   146,
+	"Route User":                             162,
+	"Running":                                220,
 	"STUN Server":                            68,
 	"Scope":                                  78,
 	"Secret":                                 76,
-	"Secret Key":                             147,
+	"Secret Key":                             149,
 	"Select Certificate File":                115,
 	"Select Certificate Key File":            117,
 	"Select Token File":                      75,
 	"Select Trusted CA File":                 119,
-	"Select Unix Path":                       181,
-	"Select a folder for directory listing.": 183,
+	"Select Unix Path":                       183,
+	"Select a folder for directory listing.": 185,
 	"Select a local directory that the admin server will load resources from.": 91,
 	"Select all":                             51,
-	"Select language":                        240,
-	"Selection Required":                     309,
-	"Server":                                 145,
+	"Select language":                        242,
+	"Selection Required":                     311,
+	"Server":                                 147,
 	"Server Address":                         65,
-	"Server Name":                            154,
+	"Server Name":                            156,
 	"Server Port":                            66,
-	"Server User":                            155,
-	"Server name is required.":               195,
-	"Service Name":                           254,
-	"Settings":                               242,
-	"Show Remote Address":                    281,
+	"Server User":                            157,
+	"Server name is required.":               197,
+	"Service Name":                           256,
+	"Settings":                               244,
+	"Show Remote Address":                    283,
 	"Show in Folder":                         40,
-	"Skip certificate verification":          132,
+	"Skip certificate verification":          133,
 	"Source":                                 72,
 	"Source Address":                         123,
-	"Start":                                  224,
-	"Start Type":                             257,
-	"Start config \"%s\"":                    228,
-	"Started":                                261,
-	"Starting":                               220,
-	"Status":                                 222,
-	"Stop":                                   225,
-	"Stop config \"%s\"":                     226,
-	"Stopped":                                219,
-	"Stopping":                               221,
-	"Strip Prefix":                           184,
-	"Subdomain":                              156,
+	"Start":                                  226,
+	"Start Type":                             259,
+	"Start config \"%s\"":                    230,
+	"Started":                                263,
+	"Starting":                               222,
+	"Status":                                 224,
+	"Stop":                                   227,
+	"Stop config \"%s\"":                     228,
+	"Stopped":                                221,
+	"Stopping":                               223,
+	"Strip Prefix":                           186,
+	"Subdomain":                              158,
 	"TCP Mux":                                124,
 	"The config \"%s\" already removed.":     32,
 	"The config is currently locked.":        58,
-	"The config name \"%s\" already exists.": 135,
-	"The current display language is":        238,
+	"The config name \"%s\" already exists.": 137,
+	"The current display language is":        240,
 	"The file \"%s\" is not a valid ZIP file.":                                    55,
-	"The number of local ports should be the same as the number of remote ports.": 205,
-	"The password is incorrect. Re-enter password.":                               303,
-	"The plugin does not support range ports.":                                    203,
-	"The proxy name \"%s\" already exists.":                                       194,
-	"The text does not match the required pattern.":                               308,
+	"The number of local ports should be the same as the number of remote ports.": 207,
+	"The password is incorrect. Re-enter password.":                               305,
+	"The plugin does not support range ports.":                                    205,
+	"The proxy name \"%s\" already exists.":                                       196,
+	"The text does not match the required pattern.":                               310,
 	"There are currently no updates available.":                                   17,
-	"This feature only supports text in INI or TOML format.":                      284,
+	"This feature only supports text in INI or TOML format.":                      286,
 	"Timeout":                 110,
-	"Times/Hour":              173,
+	"Times/Hour":              175,
 	"To Bottom":               38,
 	"To Top":                  37,
 	"Token":                   74,
 	"Token Endpoint":          79,
-	"Token file is required.": 133,
+	"Token file is required.": 135,
 	"Trusted CA":              118,
-	"Type":                    141,
-	"UDP Packet Size":         129,
-	"Unable to upgrade your config file due to proxy conversion failure, please check the proxy config and try again.\n\nBad proxy: %s": 136,
-	"Unix Path":              180,
-	"Unix path is required.": 200,
-	"Unknown":                217,
+	"Type":                    143,
+	"UDP Packet Size":         130,
+	"Unable to upgrade your config file due to proxy conversion failure, please check the proxy config and try again.\n\nBad proxy: %s": 138,
+	"Unix Path":              182,
+	"Unix path is required.": 202,
+	"Unknown":                219,
 	"Up":                     35,
 	"Use legacy file format": 127,
-	"Use master password":    235,
+	"Use master password":    237,
 	"Use system CA":          121,
 	"User":                   67,
 	"Value":                  21,
 	"Version: %s":            0,
-	"Visitor":                146,
-	"Wire Protocol":          130,
+	"Visitor":                148,
+	"Wire Protocol":          131,
 	"Work Conns":             82,
-	"Yes":                    214,
-	"You can find more settings here.\nIncludes application updates, initial default values, etc.":                                  241,
-	"You can set a password to restrict access to this program.\nYou will be asked to enter it the next time you use this program.": 234,
-	"You must enter an administration password to operate the %s.":                                                                  301,
-	"You must restart program to apply the modification.":                                                                           239,
-	"Your connection to the server is encrypted":                                                                                    223,
-	"ms": 171,
+	"Yes":                    216,
+	"You can find more settings here.\nIncludes application updates, initial default values, etc.":                                  243,
+	"You can set a password to restrict access to this program.\nYou will be asked to enter it the next time you use this program.": 236,
+	"You must enter an administration password to operate the %s.":                                                                  303,
+	"You must restart program to apply the modification.":                                                                           241,
+	"Your connection to the server is encrypted":                                                                                    225,
+	"ms": 173,
 	"s":  98,
 }
 
-var en_USIndex = []uint32{ // 313 elements
+var en_USIndex = []uint32{ // 315 elements
 	// Entry 0 - 1F
 	0x00000000, 0x0000000f, 0x00000022, 0x00000032,
 	0x0000003c, 0x00000050, 0x00000062, 0x0000006c,
@@ -395,61 +397,61 @@ var en_USIndex = []uint32{ // 313 elements
 	0x00000754, 0x0000076e, 0x0000077c, 0x00000785,
 	0x00000794, 0x0000079c, 0x000007b5, 0x000007d0,
 	// Entry 80 - 9F
-	0x000007e7, 0x000007f0, 0x00000800, 0x0000080e,
-	0x00000818, 0x00000836, 0x0000084e, 0x00000864,
-	0x0000088c, 0x0000090f, 0x00000919, 0x0000092c,
-	0x00000938, 0x0000093f, 0x00000944, 0x00000954,
-	0x00000965, 0x0000096a, 0x00000971, 0x00000979,
-	0x00000984, 0x00000992, 0x0000099d, 0x000009a9,
-	0x000009b5, 0x000009c2, 0x000009cc, 0x000009d8,
-	0x000009e4, 0x000009ee, 0x000009fd, 0x00000a07,
+	0x000007e7, 0x000007f0, 0x000007ff, 0x0000080f,
+	0x0000081d, 0x00000827, 0x00000845, 0x0000084b,
+	0x00000863, 0x00000879, 0x000008a1, 0x00000924,
+	0x0000092e, 0x00000941, 0x0000094d, 0x00000954,
+	0x00000959, 0x00000969, 0x0000097a, 0x0000097f,
+	0x00000986, 0x0000098e, 0x00000999, 0x000009a7,
+	0x000009b2, 0x000009be, 0x000009ca, 0x000009d7,
+	0x000009e1, 0x000009ed, 0x000009f9, 0x00000a03,
 	// Entry A0 - BF
-	0x00000a13, 0x00000a1e, 0x00000a25, 0x00000a2f,
-	0x00000a3e, 0x00000a43, 0x00000a4b, 0x00000a57,
-	0x00000a62, 0x00000a6e, 0x00000a89, 0x00000a92,
-	0x00000a95, 0x00000aa1, 0x00000aac, 0x00000abb,
-	0x00000ac5, 0x00000ad3, 0x00000ae0, 0x00000ae7,
-	0x00000af3, 0x00000afd, 0x00000b0e, 0x00000b19,
-	0x00000b40, 0x00000b4d, 0x00000b5a, 0x00000b60,
-	0x00000b6a, 0x00000b77, 0x00000b82, 0x00000b90,
+	0x00000a12, 0x00000a1c, 0x00000a28, 0x00000a33,
+	0x00000a3a, 0x00000a44, 0x00000a53, 0x00000a58,
+	0x00000a60, 0x00000a6c, 0x00000a77, 0x00000a83,
+	0x00000a9e, 0x00000aa7, 0x00000aaa, 0x00000ab6,
+	0x00000ac1, 0x00000ad0, 0x00000ada, 0x00000ae8,
+	0x00000af5, 0x00000afc, 0x00000b08, 0x00000b12,
+	0x00000b23, 0x00000b2e, 0x00000b55, 0x00000b62,
+	0x00000b6f, 0x00000b75, 0x00000b7f, 0x00000b8c,
 	// Entry C0 - DF
-	0x00000b9f, 0x00000bad, 0x00000bc2, 0x00000be9,
-	0x00000c02, 0x00000c19, 0x00000c38, 0x00000c53,
-	0x00000c6b, 0x00000c82, 0x00000c96, 0x00000cb4,
-	0x00000cdd, 0x00000cf2, 0x00000d3e, 0x00000d82,
-	0x00000d87, 0x00000d97, 0x00000d9e, 0x00000da3,
-	0x00000dac, 0x00000db5, 0x00000dc6, 0x00000dca,
-	0x00000dcd, 0x00000ddc, 0x00000de4, 0x00000dec,
-	0x00000df4, 0x00000dfd, 0x00000e06, 0x00000e0d,
+	0x00000b97, 0x00000ba5, 0x00000bb4, 0x00000bc2,
+	0x00000bd7, 0x00000bfe, 0x00000c17, 0x00000c2e,
+	0x00000c4d, 0x00000c68, 0x00000c80, 0x00000c97,
+	0x00000cab, 0x00000cc9, 0x00000cf2, 0x00000d07,
+	0x00000d53, 0x00000d97, 0x00000d9c, 0x00000dac,
+	0x00000db3, 0x00000db8, 0x00000dc1, 0x00000dca,
+	0x00000ddb, 0x00000ddf, 0x00000de2, 0x00000df1,
+	0x00000df9, 0x00000e01, 0x00000e09, 0x00000e12,
 	// Entry E0 - FF
-	0x00000e38, 0x00000e3e, 0x00000e43, 0x00000e57,
-	0x00000e8b, 0x00000ea0, 0x00000eb0, 0x00000eb5,
-	0x00000ebf, 0x00000ecb, 0x00000edb, 0x00000f58,
-	0x00000f6c, 0x00000f7c, 0x00000f86, 0x00000fa6,
-	0x00000fda, 0x00000fea, 0x00001046, 0x0000104f,
-	0x00001061, 0x00001075, 0x00001087, 0x00001098,
-	0x000010a0, 0x000010c0, 0x000010c9, 0x000010d3,
-	0x000010e1, 0x000010e8, 0x000010f3, 0x00001100,
+	0x00000e1b, 0x00000e22, 0x00000e4d, 0x00000e53,
+	0x00000e58, 0x00000e6c, 0x00000ea0, 0x00000eb5,
+	0x00000ec5, 0x00000eca, 0x00000ed4, 0x00000ee0,
+	0x00000ef0, 0x00000f6d, 0x00000f81, 0x00000f91,
+	0x00000f9b, 0x00000fbb, 0x00000fef, 0x00000fff,
+	0x0000105b, 0x00001064, 0x00001076, 0x0000108a,
+	0x0000109c, 0x000010ad, 0x000010b5, 0x000010d5,
+	0x000010de, 0x000010e8, 0x000010f6, 0x000010fd,
 	// Entry 100 - 11F
-	0x0000110c, 0x0000111e, 0x00001129, 0x0000113c,
-	0x00001156, 0x00001170, 0x00001178, 0x00001180,
-	0x00001189, 0x0000119a, 0x000011a5, 0x000011ab,
-	0x000011b5, 0x000011c4, 0x000011d7, 0x000011df,
-	0x000011e7, 0x000011ef, 0x000011f7, 0x00001208,
-	0x0000121d, 0x0000122a, 0x0000123b, 0x00001243,
-	0x0000124b, 0x0000125a, 0x0000126e, 0x00001282,
-	0x00001290, 0x000012c7, 0x000012dc, 0x00001311,
+	0x00001108, 0x00001115, 0x00001121, 0x00001133,
+	0x0000113e, 0x00001151, 0x0000116b, 0x00001185,
+	0x0000118d, 0x00001195, 0x0000119e, 0x000011af,
+	0x000011ba, 0x000011c0, 0x000011ca, 0x000011d9,
+	0x000011ec, 0x000011f4, 0x000011fc, 0x00001204,
+	0x0000120c, 0x0000121d, 0x00001232, 0x0000123f,
+	0x00001250, 0x00001258, 0x00001260, 0x0000126f,
+	0x00001283, 0x00001297, 0x000012a5, 0x000012dc,
 	// Entry 120 - 13F
-	0x00001326, 0x00001360, 0x00001376, 0x000013ac,
-	0x000013c2, 0x000013fd, 0x00001404, 0x00001417,
-	0x00001423, 0x0000144e, 0x00001454, 0x00001477,
-	0x00001480, 0x0000148f, 0x000014cf, 0x000014ed,
-	0x0000151b, 0x00001529, 0x00001556, 0x00001581,
-	0x0000159d, 0x000015cb, 0x000015de, 0x00001609,
-	0x00001622,
-} // Size: 1276 bytes
+	0x000012f1, 0x00001326, 0x0000133b, 0x00001375,
+	0x0000138b, 0x000013c1, 0x000013d7, 0x00001412,
+	0x00001419, 0x0000142c, 0x00001438, 0x00001463,
+	0x00001469, 0x0000148c, 0x00001495, 0x000014a4,
+	0x000014e4, 0x00001502, 0x00001530, 0x0000153e,
+	0x0000156b, 0x00001596, 0x000015b2, 0x000015e0,
+	0x000015f3, 0x0000161e, 0x00001637,
+} // Size: 1284 bytes
 
-const en_USData string = "" + // Size: 5666 bytes
+const en_USData string = "" + // Size: 5687 bytes
 	"\x02Version: %[1]s\x02FRP version: %[1]s\x02Built on: %[1]s\x02All Files" +
 	"\x02Configuration Files\x02Certificate Files\x02Key Files\x02Password mi" +
 	"smatch\x02Please check and try again.\x02New Version!\x02About\x02Downlo" +
@@ -484,68 +486,68 @@ const en_USData string = "" + // Size: 5666 bytes
 	"ted CA\x02Select Trusted CA File\x02Disable custom first byte\x02Use sys" +
 	"tem CA\x02Advanced\x02Source Address\x02TCP Mux\x02Exit after login fail" +
 	"ure\x02Disable auto-start at boot\x02Use legacy file format\x02Metadata" +
-	"\x02UDP Packet Size\x02Wire Protocol\x02Proxy URL\x02Skip certificate ve" +
-	"rification\x02Token file is required.\x02Config already exists\x02The co" +
-	"nfig name \x22%[1]s\x22 already exists.\x02Unable to upgrade your config" +
-	" file due to proxy conversion failure, please check the proxy config and" +
-	" try again.\x0a\x0aBad proxy: %[1]s\x02New Proxy\x02Edit Proxy - %[1]s" +
-	"\x02Annotations\x02Random\x02Type\x02Request headers\x02Response headers" +
-	"\x02Role\x02Server\x02Visitor\x02Secret Key\x02Local Address\x02Local Po" +
-	"rt\x02Remote Port\x02Allow Users\x02Bind Address\x02Bind Port\x02Server " +
-	"Name\x02Server User\x02Subdomain\x02Custom Domains\x02Locations\x02Multi" +
-	"plexer\x02Route User\x02Client\x02Bandwidth\x02Proxy Protocol\x02Auto" +
-	"\x02Default\x02Keep Tunnel\x02Encryption\x02Compression\x02Disable Assis" +
-	"ted Addresses\x02Fallback\x02ms\x02Retry Count\x02Times/Hour\x02Retry In" +
-	"terval\x02HTTP User\x02HTTP Password\x02Host Rewrite\x02Plugin\x02Plugin" +
-	" Name\x02Unix Path\x02Select Unix Path\x02Local Path\x02Select a folder " +
-	"for directory listing.\x02Strip Prefix\x02Load Balance\x02Group\x02Group" +
-	" Key\x02Health Check\x02Check Type\x02Check Timeout\x02Check Interval" +
-	"\x02Failure Count\x02Proxy already exists\x02The proxy name \x22%[1]s" +
-	"\x22 already exists.\x02Server name is required.\x02Bind port is require" +
-	"d.\x02Requires local port or plugin.\x02Local address is required.\x02Lo" +
-	"cal path is required.\x02Unix path is required.\x02Invalid local port." +
-	"\x02Health check url is required.\x02The plugin does not support range p" +
-	"orts.\x02Invalid remote port.\x02The number of local ports should be the" +
-	" same as the number of remote ports.\x02Custom domains and subdomain sho" +
-	"uld have at least one of these set.\x02Copy\x02Open Log Folder\x02Latest" +
-	"\x02Item\x02NAT Type\x02Behavior\x02External Address\x02Yes\x02No\x02Pub" +
-	"lic Network\x02Unknown\x02Running\x02Stopped\x02Starting\x02Stopping\x02" +
-	"Status\x02Your connection to the server is encrypted\x02Start\x02Stop" +
-	"\x02Stop config \x22%[1]s\x22\x02Are you sure you would like to stop con" +
-	"fig \x22%[1]s\x22?\x02Start config \x22%[1]s\x22\x02Local Directory\x02P" +
-	"ort\x02Open Port\x02Preferences\x02Master password\x02You can set a pass" +
-	"word to restrict access to this program.\x0aYou will be asked to enter i" +
-	"t the next time you use this program.\x02Use master password\x02Change P" +
-	"assword\x02Languages\x02The current display language is\x02You must rest" +
-	"art program to apply the modification.\x02Select language\x02You can fin" +
-	"d more settings here.\x0aIncludes application updates, initial default v" +
-	"alues, etc.\x02Settings\x02Password removed.\x02New master password\x02R" +
-	"e-enter password\x02Password is set.\x02General\x02Automatically check f" +
-	"or updates\x02Defaults\x02Log Level\x02Log retention\x02Manual\x02Identi" +
-	"fier\x02Service Name\x02File Format\x02Number of Proxies\x02Start Type" +
-	"\x02%[1]d Files, %[2]s\x02Number of TCP Connections\x02Number of UDP Con" +
-	"nections\x02Started\x02Created\x02Modified\x02%[1]s Properties\x02Copy V" +
-	"alue\x02Error\x02Quick Add\x02Remote Desktop\x02Add Remote Desktop\x02Ad" +
-	"d VNC\x02Add SSH\x02Add Web\x02Add FTP\x02HTTP File Server\x02Add HTTP F" +
-	"ile Server\x02Proxy Server\x02Add Proxy Server\x02Disable\x02Domains\x02" +
-	"Remote Address\x02Show Remote Address\x02Copy Access Address\x02Error me" +
-	"ssage\x02This feature only supports text in INI or TOML format.\x02Delet" +
-	"e proxy \x22%[1]s\x22\x02Are you sure you would like to delete proxy " +
-	"\x22%[1]s\x22?\x02Delete %[1]d proxies\x02Are you sure that you want to " +
-	"delete these %[1]d proxies?\x02Disable proxy \x22%[1]s\x22\x02Are you su" +
-	"re you would like to disable proxy \x22%[1]s\x22?\x02Disable %[1]d proxi" +
-	"es\x02Are you sure that you want to disable these %[1]d proxies?\x02Enab" +
-	"le\x02Passive Port Range\x02FRP Manager\x02* Support batch import, one l" +
-	"ink per line.\x02Ready\x02Please enter the correct URL list.\x02Download" +
-	"\x02Enter Password\x02You must enter an administration password to opera" +
-	"te the %[1]s.\x02Enter Administration Password\x02The password is incorr" +
-	"ect. Re-enter password.\x02Invalid Input\x02Please enter a number from %" +
-	".[1]f to %.[2]f.\x02Please enter a number from %[1]s to %[2]s.\x02Number" +
-	" out of allowed range\x02The text does not match the required pattern." +
-	"\x02Selection Required\x02Please select one of the provided options.\x02" +
-	"A selection is required."
+	"\x02Metrics Server\x02UDP Packet Size\x02Wire Protocol\x02Proxy URL\x02S" +
+	"kip certificate verification\x02Reset\x02Token file is required.\x02Conf" +
+	"ig already exists\x02The config name \x22%[1]s\x22 already exists.\x02Un" +
+	"able to upgrade your config file due to proxy conversion failure, please" +
+	" check the proxy config and try again.\x0a\x0aBad proxy: %[1]s\x02New Pr" +
+	"oxy\x02Edit Proxy - %[1]s\x02Annotations\x02Random\x02Type\x02Request he" +
+	"aders\x02Response headers\x02Role\x02Server\x02Visitor\x02Secret Key\x02" +
+	"Local Address\x02Local Port\x02Remote Port\x02Allow Users\x02Bind Addres" +
+	"s\x02Bind Port\x02Server Name\x02Server User\x02Subdomain\x02Custom Doma" +
+	"ins\x02Locations\x02Multiplexer\x02Route User\x02Client\x02Bandwidth\x02" +
+	"Proxy Protocol\x02Auto\x02Default\x02Keep Tunnel\x02Encryption\x02Compre" +
+	"ssion\x02Disable Assisted Addresses\x02Fallback\x02ms\x02Retry Count\x02" +
+	"Times/Hour\x02Retry Interval\x02HTTP User\x02HTTP Password\x02Host Rewri" +
+	"te\x02Plugin\x02Plugin Name\x02Unix Path\x02Select Unix Path\x02Local Pa" +
+	"th\x02Select a folder for directory listing.\x02Strip Prefix\x02Load Bal" +
+	"ance\x02Group\x02Group Key\x02Health Check\x02Check Type\x02Check Timeou" +
+	"t\x02Check Interval\x02Failure Count\x02Proxy already exists\x02The prox" +
+	"y name \x22%[1]s\x22 already exists.\x02Server name is required.\x02Bind" +
+	" port is required.\x02Requires local port or plugin.\x02Local address is" +
+	" required.\x02Local path is required.\x02Unix path is required.\x02Inval" +
+	"id local port.\x02Health check url is required.\x02The plugin does not s" +
+	"upport range ports.\x02Invalid remote port.\x02The number of local ports" +
+	" should be the same as the number of remote ports.\x02Custom domains and" +
+	" subdomain should have at least one of these set.\x02Copy\x02Open Log Fo" +
+	"lder\x02Latest\x02Item\x02NAT Type\x02Behavior\x02External Address\x02Ye" +
+	"s\x02No\x02Public Network\x02Unknown\x02Running\x02Stopped\x02Starting" +
+	"\x02Stopping\x02Status\x02Your connection to the server is encrypted\x02" +
+	"Start\x02Stop\x02Stop config \x22%[1]s\x22\x02Are you sure you would lik" +
+	"e to stop config \x22%[1]s\x22?\x02Start config \x22%[1]s\x22\x02Local D" +
+	"irectory\x02Port\x02Open Port\x02Preferences\x02Master password\x02You c" +
+	"an set a password to restrict access to this program.\x0aYou will be ask" +
+	"ed to enter it the next time you use this program.\x02Use master passwor" +
+	"d\x02Change Password\x02Languages\x02The current display language is\x02" +
+	"You must restart program to apply the modification.\x02Select language" +
+	"\x02You can find more settings here.\x0aIncludes application updates, in" +
+	"itial default values, etc.\x02Settings\x02Password removed.\x02New maste" +
+	"r password\x02Re-enter password\x02Password is set.\x02General\x02Automa" +
+	"tically check for updates\x02Defaults\x02Log Level\x02Log retention\x02M" +
+	"anual\x02Identifier\x02Service Name\x02File Format\x02Number of Proxies" +
+	"\x02Start Type\x02%[1]d Files, %[2]s\x02Number of TCP Connections\x02Num" +
+	"ber of UDP Connections\x02Started\x02Created\x02Modified\x02%[1]s Proper" +
+	"ties\x02Copy Value\x02Error\x02Quick Add\x02Remote Desktop\x02Add Remote" +
+	" Desktop\x02Add VNC\x02Add SSH\x02Add Web\x02Add FTP\x02HTTP File Server" +
+	"\x02Add HTTP File Server\x02Proxy Server\x02Add Proxy Server\x02Disable" +
+	"\x02Domains\x02Remote Address\x02Show Remote Address\x02Copy Access Addr" +
+	"ess\x02Error message\x02This feature only supports text in INI or TOML f" +
+	"ormat.\x02Delete proxy \x22%[1]s\x22\x02Are you sure you would like to d" +
+	"elete proxy \x22%[1]s\x22?\x02Delete %[1]d proxies\x02Are you sure that " +
+	"you want to delete these %[1]d proxies?\x02Disable proxy \x22%[1]s\x22" +
+	"\x02Are you sure you would like to disable proxy \x22%[1]s\x22?\x02Disab" +
+	"le %[1]d proxies\x02Are you sure that you want to disable these %[1]d pr" +
+	"oxies?\x02Enable\x02Passive Port Range\x02FRP Manager\x02* Support batch" +
+	" import, one link per line.\x02Ready\x02Please enter the correct URL lis" +
+	"t.\x02Download\x02Enter Password\x02You must enter an administration pas" +
+	"sword to operate the %[1]s.\x02Enter Administration Password\x02The pass" +
+	"word is incorrect. Re-enter password.\x02Invalid Input\x02Please enter a" +
+	" number from %.[1]f to %.[2]f.\x02Please enter a number from %[1]s to %[" +
+	"2]s.\x02Number out of allowed range\x02The text does not match the requi" +
+	"red pattern.\x02Selection Required\x02Please select one of the provided " +
+	"options.\x02A selection is required."
 
-var es_ESIndex = []uint32{ // 313 elements
+var es_ESIndex = []uint32{ // 315 elements
 	// Entry 0 - 1F
 	0x00000000, 0x00000010, 0x00000024, 0x00000041,
 	0x00000054, 0x0000006f, 0x00000087, 0x00000096,
@@ -583,61 +585,61 @@ var es_ESIndex = []uint32{ // 313 elements
 	0x0000098c, 0x000009b1, 0x000009c8, 0x000009d1,
 	0x000009e9, 0x000009f1, 0x00000a1f, 0x00000a4c,
 	// Entry 80 - 9F
-	0x00000a71, 0x00000a7b, 0x00000a93, 0x00000aa6,
-	0x00000ab3, 0x00000adb, 0x00000afc, 0x00000b18,
-	0x00000b47, 0x00000c02, 0x00000c0e, 0x00000c23,
-	0x00000c2f, 0x00000c39, 0x00000c3e, 0x00000c54,
-	0x00000c6b, 0x00000c70, 0x00000c79, 0x00000c83,
-	0x00000c91, 0x00000ca2, 0x00000caf, 0x00000cbd,
-	0x00000ccf, 0x00000ce4, 0x00000cf5, 0x00000d09,
-	0x00000d1e, 0x00000d29, 0x00000d41, 0x00000d4a,
+	0x00000a71, 0x00000a7b, 0x00000a91, 0x00000aa9,
+	0x00000abc, 0x00000ac9, 0x00000af1, 0x00000afb,
+	0x00000b1c, 0x00000b38, 0x00000b67, 0x00000c22,
+	0x00000c2e, 0x00000c43, 0x00000c4f, 0x00000c59,
+	0x00000c5e, 0x00000c74, 0x00000c8b, 0x00000c90,
+	0x00000c99, 0x00000ca3, 0x00000cb1, 0x00000cc2,
+	0x00000ccf, 0x00000cdd, 0x00000cef, 0x00000d04,
+	0x00000d15, 0x00000d29, 0x00000d3e, 0x00000d49,
 	// Entry A0 - BF
-	0x00000d56, 0x00000d66, 0x00000d6e, 0x00000d7a,
-	0x00000d8a, 0x00000d8f, 0x00000d9b, 0x00000dab,
-	0x00000db3, 0x00000dbf, 0x00000de2, 0x00000deb,
-	0x00000df7, 0x00000e0d, 0x00000e18, 0x00000e2f,
-	0x00000e3c, 0x00000e4d, 0x00000e61, 0x00000e6a,
-	0x00000e71, 0x00000e7b, 0x00000e96, 0x00000ea1,
-	0x00000ed6, 0x00000ee6, 0x00000efa, 0x00000f00,
-	0x00000f0f, 0x00000f20, 0x00000f25, 0x00000f39,
+	0x00000d61, 0x00000d6a, 0x00000d76, 0x00000d86,
+	0x00000d8e, 0x00000d9a, 0x00000daa, 0x00000daf,
+	0x00000dbb, 0x00000dcb, 0x00000dd3, 0x00000ddf,
+	0x00000e02, 0x00000e0b, 0x00000e17, 0x00000e2d,
+	0x00000e38, 0x00000e4f, 0x00000e5c, 0x00000e6d,
+	0x00000e81, 0x00000e8a, 0x00000e91, 0x00000e9b,
+	0x00000eb6, 0x00000ec1, 0x00000ef6, 0x00000f06,
+	0x00000f1a, 0x00000f20, 0x00000f2f, 0x00000f40,
 	// Entry C0 - DF
-	0x00000f43, 0x00000f56, 0x00000f69, 0x00000f8f,
-	0x00000fb6, 0x00000fda, 0x00000fff, 0x0000101d,
-	0x00001035, 0x0000104f, 0x00001068, 0x00001097,
-	0x000010c2, 0x000010dc, 0x00001131, 0x0000118b,
-	0x00001192, 0x000011a1, 0x000011a9, 0x000011af,
-	0x000011bb, 0x000011ca, 0x000011dd, 0x000011e1,
-	0x000011e4, 0x000011f1, 0x000011fd, 0x00001204,
-	0x0000120d, 0x00001218, 0x0000121f, 0x00001226,
+	0x00000f45, 0x00000f59, 0x00000f63, 0x00000f76,
+	0x00000f89, 0x00000faf, 0x00000fd6, 0x00000ffa,
+	0x0000101f, 0x0000103d, 0x00001055, 0x0000106f,
+	0x00001088, 0x000010b7, 0x000010e2, 0x000010fc,
+	0x00001151, 0x000011ab, 0x000011b2, 0x000011c1,
+	0x000011c9, 0x000011cf, 0x000011db, 0x000011ea,
+	0x000011fd, 0x00001201, 0x00001204, 0x00001211,
+	0x0000121d, 0x00001224, 0x0000122d, 0x00001238,
 	// Entry E0 - FF
-	0x00001250, 0x00001259, 0x00001264, 0x00001283,
-	0x000012c2, 0x000012e1, 0x000012f2, 0x000012f9,
-	0x00001308, 0x00001315, 0x00001329, 0x000013b9,
-	0x000013d2, 0x000013e9, 0x000013f1, 0x00001417,
-	0x00001451, 0x00001466, 0x000014e6, 0x000014ee,
-	0x00001505, 0x0000151f, 0x0000153f, 0x00001561,
-	0x00001569, 0x00001591, 0x000015a1, 0x000015b3,
-	0x000015cb, 0x000015d2, 0x000015e0, 0x000015f4,
+	0x0000123f, 0x00001246, 0x00001270, 0x00001279,
+	0x00001284, 0x000012a3, 0x000012e2, 0x00001301,
+	0x00001312, 0x00001319, 0x00001328, 0x00001335,
+	0x00001349, 0x000013d9, 0x000013f2, 0x00001409,
+	0x00001411, 0x00001437, 0x00001471, 0x00001486,
+	0x00001506, 0x0000150e, 0x00001525, 0x0000153f,
+	0x0000155f, 0x00001581, 0x00001589, 0x000015b1,
+	0x000015c1, 0x000015d3, 0x000015eb, 0x000015f2,
 	// Entry 100 - 11F
-	0x00001607, 0x0000161a, 0x00001629, 0x0000163f,
-	0x00001659, 0x00001673, 0x0000167c, 0x00001683,
-	0x0000168e, 0x000016a3, 0x000016b0, 0x000016b6,
-	0x000016c6, 0x000016d8, 0x000016f2, 0x000016fe,
-	0x0000170a, 0x00001716, 0x00001722, 0x0000173c,
-	0x0000175e, 0x0000176d, 0x00001784, 0x00001791,
-	0x0000179a, 0x000017ac, 0x000017c6, 0x000017e2,
-	0x000017f3, 0x0000182a, 0x00001841, 0x00001878,
+	0x00001600, 0x00001614, 0x00001627, 0x0000163a,
+	0x00001649, 0x0000165f, 0x00001679, 0x00001693,
+	0x0000169c, 0x000016a3, 0x000016ae, 0x000016c3,
+	0x000016d0, 0x000016d6, 0x000016e6, 0x000016f8,
+	0x00001712, 0x0000171e, 0x0000172a, 0x00001736,
+	0x00001742, 0x0000175c, 0x0000177e, 0x0000178d,
+	0x000017a4, 0x000017b1, 0x000017ba, 0x000017cc,
+	0x000017e6, 0x00001802, 0x00001813, 0x0000184a,
 	// Entry 120 - 13F
-	0x0000188f, 0x000018cb, 0x000018e6, 0x0000191f,
-	0x00001938, 0x00001974, 0x0000197e, 0x00001996,
-	0x000019ab, 0x000019e2, 0x000019e8, 0x00001a0d,
-	0x00001a17, 0x00001a31, 0x00001a75, 0x00001a9f,
-	0x00001ade, 0x00001aef, 0x00001b16, 0x00001b3b,
-	0x00001b5d, 0x00001b8c, 0x00001ba1, 0x00001bd0,
-	0x00001bec,
-} // Size: 1276 bytes
+	0x00001861, 0x00001898, 0x000018af, 0x000018eb,
+	0x00001906, 0x0000193f, 0x00001958, 0x00001994,
+	0x0000199e, 0x000019b6, 0x000019cb, 0x00001a02,
+	0x00001a08, 0x00001a2d, 0x00001a37, 0x00001a51,
+	0x00001a95, 0x00001abf, 0x00001afe, 0x00001b0f,
+	0x00001b36, 0x00001b5b, 0x00001b7d, 0x00001bac,
+	0x00001bc1, 0x00001bf0, 0x00001c0c,
+} // Size: 1284 bytes
 
-const es_ESData string = "" + // Size: 7148 bytes
+const es_ESData string = "" + // Size: 7180 bytes
 	"\x02Versión: %[1]s\x02Versión FRP: %[1]s\x02Fecha de compilación: %[1]s" +
 	"\x02Todos los archivos\x02Archivos de configuración\x02Archivos de certi" +
 	"ficado\x02Archivos clave\x02Contraseña no coincide\x02Por favor revisa e" +
@@ -680,79 +682,79 @@ const es_ESData string = "" + // Size: 7148 bytes
 	" primer byte personalizado\x02Usar la CA del sistema\x02Avanzado\x02Dire" +
 	"cción de la fuente\x02Mux TCP\x02Salir después de fallar el inicio de se" +
 	"sión\x02Desactivar el inicio automático al arrancar\x02Utilizar formato " +
-	"de archivo heredado\x02Metadatos\x02Tamaño del paquete UDP\x02Protocolo " +
-	"de cable\x02URL de proxy\x02Omitir la verificación del certificado\x02Se" +
-	" requiere el archivo de token.\x02La configuración ya existe\x02El nombr" +
-	"e de configuración \x22%[1]s\x22 ya existe.\x02No se puede actualizar su" +
-	" archivo de configuración debido a un error en la conversión del proxy. " +
-	"Verifique la configuración del proxy e inténtelo nuevamente.\x0a\x0aProx" +
-	"y incorrecto: %[1]s\x02Nuevo Proxy\x02Editar Proxy - %[1]s\x02Anotacione" +
-	"s\x02Aleatorio\x02Tipo\x02Solicitar encabezados\x02Cabeceras de respuest" +
-	"a\x02Role\x02Servidor\x02Visitante\x02Llave secreta\x02Dirección local" +
-	"\x02Puerto local\x02Puerto remoto\x02Permitir usuarios\x02Dirección de e" +
-	"nlace\x02Puerto de enlace\x02Nombre del servidor\x02Usuario del servidor" +
-	"\x02Subdominio\x02Dominios personalizados\x02Ruta URL\x02Multiplexor\x02" +
-	"Usuario de ruta\x02Cliente\x02Banda ancha\x02Protocolo proxy\x02Auto\x02" +
-	"Por defecto\x02Mantener túnel\x02Cifrado\x02Compresión\x02Deshabilitar d" +
-	"irecciones asistidas\x02Repuesto\x02milisegundo\x02Número de reintentos" +
-	"\x02Veces/Hora\x02Intervalo de reintento\x02Usuario HTTP\x02Contraseña H" +
-	"TTP\x02Reescritura de host\x02Enchufar\x02Nombre\x02Ruta Unix\x02Selecci" +
-	"one la ruta de Unix\x02Ruta local\x02Seleccione una carpeta para la list" +
-	"a de directorios.\x02Prefijo de tira\x02Equilibrio de carga\x02Grupo\x02" +
-	"Clave de grupo\x02Chequeo de salud\x02Tipo\x02Se acabó el tiempo\x02Inte" +
-	"rvalo\x02Recuento de fallas\x02El proxy ya existe\x02El nombre de proxy " +
-	"\x22%[1]s\x22 ya existe.\x02El nombre del servidor es obligatorio.\x02Se" +
-	" requiere puerto de vinculación.\x02Requiere puerto local o complemento." +
-	"\x02Se requiere dirección local.\x02Se requiere ruta local.\x02Se requie" +
-	"re la ruta Unix.\x02Puerto local no válido.\x02Se requiere la URL de ver" +
-	"ificación de estado.\x02El complemento no admite puertos de rango.\x02Pu" +
-	"erto remoto no válido.\x02La cantidad de puertos locales debe ser la mis" +
-	"ma que la cantidad de puertos remotos.\x02Los dominios y subdominios per" +
-	"sonalizados deben tener al menos uno de estos configurados.\x02Copiar" +
-	"\x02Abrir registro\x02Último\x02Ítem\x02Tipo de NAT\x02Comportamiento" +
-	"\x02Dirección externa\x02Sí\x02No\x02Red pública\x02Desconocido\x02Corre" +
-	"r\x02Detenido\x02Comenzando\x02Parada\x02Estado\x02Su conexión al servid" +
-	"or está encriptada\x02Comienzo\x02Deténgase\x02Detener configuración " +
-	"\x22%[1]s\x22\x02¿Está seguro de que desea detener la configuración \x22" +
-	"%[1]s\x22?\x02Iniciar configuración \x22%[1]s\x22\x02Directorio local" +
-	"\x02Puerto\x02Puerto abierto\x02Preferencias\x02Contraseña maestra\x02Pu" +
-	"ede establecer una contraseña para restringir el acceso a este programa." +
-	"\x0aSe le pedirá que lo ingrese la próxima vez que use este programa." +
-	"\x02Usar contraseña maestra\x02Cambiar la contraseña\x02Idiomas\x02El id" +
-	"ioma de visualización actual es\x02Debe reiniciar el programa para aplic" +
-	"ar la modificación.\x02Seleccione el idioma\x02Puedes encontrar más conf" +
-	"iguraciones aquí.\x0aIncluye actualizaciones de la aplicación, valores p" +
-	"redeterminados iniciales, etc.\x02Ajustes\x02Contraseña eliminada.\x02Nu" +
-	"eva contraseña maestra\x02Escriba la contraseña otra vez\x02La contraseñ" +
-	"a está configurada.\x02General\x02Buscar actualizaciones automáticamente" +
-	"\x02Predeterminados\x02Nivel de registro\x02Retención de registros\x02Ma" +
-	"nual\x02Identificador\x02Nombre del servicio\x02Formato de archivo\x02Nú" +
-	"mero de proxies\x02Tipo de inicio\x02%[1]d archivos, %[2]s\x02Número de " +
-	"conexiones TCP\x02Número de conexiones UDP\x02Empezado\x02Creado\x02Modi" +
-	"ficado\x02Propiedades de %[1]s\x02Copiar valor\x02Error\x02Añadir rápido" +
-	"\x02Escritorio remoto\x02Agregar escritorio remoto\x02Agregar VNC\x02Agr" +
-	"egar SSH\x02Agregar Web\x02Agregar FTP\x02Servidor de archivos HTTP\x02A" +
-	"gregar servidor de archivos HTTP\x02Servidor proxy\x02Agregar servidor p" +
-	"roxy\x02Deshabilitar\x02Dominios\x02Dirección remota\x02Mostrar direcció" +
-	"n remota\x02Copiar dirección de acceso\x02Mensaje de error\x02Esta funci" +
-	"ón solo admite texto en formato INI o TOML.\x02Eliminar proxy \x22%[1]s" +
-	"\x22\x02¿Está seguro de que desea eliminar el proxy \x22%[1]s\x22?\x02El" +
-	"iminar %[1]d proxies\x02¿Estás seguro de que deseas eliminar estos %[1]d" +
-	" proxies?\x02Deshabilitar proxy \x22%[1]s\x22\x02¿Está seguro de que des" +
-	"ea desactivar el proxy \x22%[1]s\x22?\x02Desactivar %[1]d proxies\x02¿Es" +
-	"tá seguro de que desea desactivar estos %[1]d proxies?\x02Habilitar\x02G" +
-	"ama de puertos pasivos\x02Administrador de FRP\x02* Admite importación p" +
-	"or lotes, un enlace por línea.\x02Listo\x02Introduzca la lista de URL co" +
-	"rrecta.\x02Descargar\x02Introducir la contraseña\x02Debe ingresar una co" +
-	"ntraseña de administración para operar %[1]s.\x02Ingrese la contraseña d" +
-	"e administración\x02La contraseña es incorrecta. Escriba la contraseña o" +
-	"tra vez.\x02Entrada invalida\x02Ingrese un número de %.[1]f a %.[2]f." +
-	"\x02Ingrese un número de %[1]s a %[2]s.\x02Número fuera del rango permit" +
-	"ido\x02El texto no coincide con el patrón requerido.\x02Selección requer" +
-	"ida\x02Seleccione una de las opciones proporcionadas.\x02Se requiere una" +
-	" selección."
+	"de archivo heredado\x02Metadatos\x02Servidor de métricas\x02Tamaño del p" +
+	"aquete UDP\x02Protocolo de cable\x02URL de proxy\x02Omitir la verificaci" +
+	"ón del certificado\x02Reajustar\x02Se requiere el archivo de token.\x02" +
+	"La configuración ya existe\x02El nombre de configuración \x22%[1]s\x22 y" +
+	"a existe.\x02No se puede actualizar su archivo de configuración debido a" +
+	" un error en la conversión del proxy. Verifique la configuración del pro" +
+	"xy e inténtelo nuevamente.\x0a\x0aProxy incorrecto: %[1]s\x02Nuevo Proxy" +
+	"\x02Editar Proxy - %[1]s\x02Anotaciones\x02Aleatorio\x02Tipo\x02Solicita" +
+	"r encabezados\x02Cabeceras de respuesta\x02Role\x02Servidor\x02Visitante" +
+	"\x02Llave secreta\x02Dirección local\x02Puerto local\x02Puerto remoto" +
+	"\x02Permitir usuarios\x02Dirección de enlace\x02Puerto de enlace\x02Nomb" +
+	"re del servidor\x02Usuario del servidor\x02Subdominio\x02Dominios person" +
+	"alizados\x02Ruta URL\x02Multiplexor\x02Usuario de ruta\x02Cliente\x02Ban" +
+	"da ancha\x02Protocolo proxy\x02Auto\x02Por defecto\x02Mantener túnel\x02" +
+	"Cifrado\x02Compresión\x02Deshabilitar direcciones asistidas\x02Repuesto" +
+	"\x02milisegundo\x02Número de reintentos\x02Veces/Hora\x02Intervalo de re" +
+	"intento\x02Usuario HTTP\x02Contraseña HTTP\x02Reescritura de host\x02Enc" +
+	"hufar\x02Nombre\x02Ruta Unix\x02Seleccione la ruta de Unix\x02Ruta local" +
+	"\x02Seleccione una carpeta para la lista de directorios.\x02Prefijo de t" +
+	"ira\x02Equilibrio de carga\x02Grupo\x02Clave de grupo\x02Chequeo de salu" +
+	"d\x02Tipo\x02Se acabó el tiempo\x02Intervalo\x02Recuento de fallas\x02El" +
+	" proxy ya existe\x02El nombre de proxy \x22%[1]s\x22 ya existe.\x02El no" +
+	"mbre del servidor es obligatorio.\x02Se requiere puerto de vinculación." +
+	"\x02Requiere puerto local o complemento.\x02Se requiere dirección local." +
+	"\x02Se requiere ruta local.\x02Se requiere la ruta Unix.\x02Puerto local" +
+	" no válido.\x02Se requiere la URL de verificación de estado.\x02El compl" +
+	"emento no admite puertos de rango.\x02Puerto remoto no válido.\x02La can" +
+	"tidad de puertos locales debe ser la misma que la cantidad de puertos re" +
+	"motos.\x02Los dominios y subdominios personalizados deben tener al menos" +
+	" uno de estos configurados.\x02Copiar\x02Abrir registro\x02Último\x02Íte" +
+	"m\x02Tipo de NAT\x02Comportamiento\x02Dirección externa\x02Sí\x02No\x02R" +
+	"ed pública\x02Desconocido\x02Correr\x02Detenido\x02Comenzando\x02Parada" +
+	"\x02Estado\x02Su conexión al servidor está encriptada\x02Comienzo\x02Det" +
+	"éngase\x02Detener configuración \x22%[1]s\x22\x02¿Está seguro de que de" +
+	"sea detener la configuración \x22%[1]s\x22?\x02Iniciar configuración " +
+	"\x22%[1]s\x22\x02Directorio local\x02Puerto\x02Puerto abierto\x02Prefere" +
+	"ncias\x02Contraseña maestra\x02Puede establecer una contraseña para rest" +
+	"ringir el acceso a este programa.\x0aSe le pedirá que lo ingrese la próx" +
+	"ima vez que use este programa.\x02Usar contraseña maestra\x02Cambiar la " +
+	"contraseña\x02Idiomas\x02El idioma de visualización actual es\x02Debe re" +
+	"iniciar el programa para aplicar la modificación.\x02Seleccione el idiom" +
+	"a\x02Puedes encontrar más configuraciones aquí.\x0aIncluye actualizacion" +
+	"es de la aplicación, valores predeterminados iniciales, etc.\x02Ajustes" +
+	"\x02Contraseña eliminada.\x02Nueva contraseña maestra\x02Escriba la cont" +
+	"raseña otra vez\x02La contraseña está configurada.\x02General\x02Buscar " +
+	"actualizaciones automáticamente\x02Predeterminados\x02Nivel de registro" +
+	"\x02Retención de registros\x02Manual\x02Identificador\x02Nombre del serv" +
+	"icio\x02Formato de archivo\x02Número de proxies\x02Tipo de inicio\x02%[1" +
+	"]d archivos, %[2]s\x02Número de conexiones TCP\x02Número de conexiones U" +
+	"DP\x02Empezado\x02Creado\x02Modificado\x02Propiedades de %[1]s\x02Copiar" +
+	" valor\x02Error\x02Añadir rápido\x02Escritorio remoto\x02Agregar escrito" +
+	"rio remoto\x02Agregar VNC\x02Agregar SSH\x02Agregar Web\x02Agregar FTP" +
+	"\x02Servidor de archivos HTTP\x02Agregar servidor de archivos HTTP\x02Se" +
+	"rvidor proxy\x02Agregar servidor proxy\x02Deshabilitar\x02Dominios\x02Di" +
+	"rección remota\x02Mostrar dirección remota\x02Copiar dirección de acceso" +
+	"\x02Mensaje de error\x02Esta función solo admite texto en formato INI o " +
+	"TOML.\x02Eliminar proxy \x22%[1]s\x22\x02¿Está seguro de que desea elimi" +
+	"nar el proxy \x22%[1]s\x22?\x02Eliminar %[1]d proxies\x02¿Estás seguro d" +
+	"e que deseas eliminar estos %[1]d proxies?\x02Deshabilitar proxy \x22%[1" +
+	"]s\x22\x02¿Está seguro de que desea desactivar el proxy \x22%[1]s\x22?" +
+	"\x02Desactivar %[1]d proxies\x02¿Está seguro de que desea desactivar est" +
+	"os %[1]d proxies?\x02Habilitar\x02Gama de puertos pasivos\x02Administrad" +
+	"or de FRP\x02* Admite importación por lotes, un enlace por línea.\x02Lis" +
+	"to\x02Introduzca la lista de URL correcta.\x02Descargar\x02Introducir la" +
+	" contraseña\x02Debe ingresar una contraseña de administración para opera" +
+	"r %[1]s.\x02Ingrese la contraseña de administración\x02La contraseña es " +
+	"incorrecta. Escriba la contraseña otra vez.\x02Entrada invalida\x02Ingre" +
+	"se un número de %.[1]f a %.[2]f.\x02Ingrese un número de %[1]s a %[2]s." +
+	"\x02Número fuera del rango permitido\x02El texto no coincide con el patr" +
+	"ón requerido.\x02Selección requerida\x02Seleccione una de las opciones " +
+	"proporcionadas.\x02Se requiere una selección."
 
-var ja_JPIndex = []uint32{ // 313 elements
+var ja_JPIndex = []uint32{ // 315 elements
 	// Entry 0 - 1F
 	0x00000000, 0x00000018, 0x00000034, 0x0000004f,
 	0x00000068, 0x0000007b, 0x00000091, 0x000000a7,
@@ -790,61 +792,61 @@ var ja_JPIndex = []uint32{ // 313 elements
 	0x00000b0f, 0x00000b40, 0x00000b5e, 0x00000b65,
 	0x00000b7b, 0x00000b85, 0x00000ba4, 0x00000bcf,
 	// Entry 80 - 9F
-	0x00000bfa, 0x00000c0a, 0x00000c23, 0x00000c3c,
-	0x00000c4c, 0x00000c74, 0x00000c9f, 0x00000cc1,
-	0x00000cf4, 0x00000dc1, 0x00000dd7, 0x00000df5,
-	0x00000dfc, 0x00000e09, 0x00000e13, 0x00000e2f,
-	0x00000e4b, 0x00000e52, 0x00000e5c, 0x00000e69,
-	0x00000e73, 0x00000e8c, 0x00000ea2, 0x00000eb8,
-	0x00000ed4, 0x00000eed, 0x00000f03, 0x00000f13,
-	0x00000f2c, 0x00000f3f, 0x00000f58, 0x00000f6f,
+	0x00000bfa, 0x00000c0a, 0x00000c26, 0x00000c3f,
+	0x00000c58, 0x00000c68, 0x00000c90, 0x00000c9d,
+	0x00000cc8, 0x00000cea, 0x00000d1d, 0x00000dea,
+	0x00000e00, 0x00000e1e, 0x00000e25, 0x00000e32,
+	0x00000e3c, 0x00000e58, 0x00000e74, 0x00000e7b,
+	0x00000e85, 0x00000e92, 0x00000e9c, 0x00000eb5,
+	0x00000ecb, 0x00000ee1, 0x00000efd, 0x00000f16,
+	0x00000f2c, 0x00000f3c, 0x00000f55, 0x00000f68,
 	// Entry A0 - BF
-	0x00000f85, 0x00000f9b, 0x00000fae, 0x00000fb8,
-	0x00000fd4, 0x00000fdb, 0x00000fe5, 0x00001001,
-	0x0000100b, 0x00001012, 0x0000103d, 0x00001044,
-	0x0000104e, 0x00001061, 0x0000106c, 0x0000107c,
-	0x0000108e, 0x000010a3, 0x000010bc, 0x000010cc,
-	0x000010df, 0x000010eb, 0x00001100, 0x00001113,
-	0x00001153, 0x00001172, 0x0000117f, 0x0000118c,
-	0x000011a2, 0x000011af, 0x000011b9, 0x000011cc,
+	0x00000f81, 0x00000f98, 0x00000fae, 0x00000fc4,
+	0x00000fd7, 0x00000fe1, 0x00000ffd, 0x00001004,
+	0x0000100e, 0x0000102a, 0x00001034, 0x0000103b,
+	0x00001066, 0x0000106d, 0x00001077, 0x0000108a,
+	0x00001095, 0x000010a5, 0x000010b7, 0x000010cc,
+	0x000010e5, 0x000010f5, 0x00001108, 0x00001114,
+	0x00001129, 0x0000113c, 0x0000117c, 0x0000119b,
+	0x000011a8, 0x000011b5, 0x000011cb, 0x000011d8,
 	// Entry C0 - DF
-	0x000011df, 0x000011e9, 0x00001211, 0x0000124a,
-	0x0000126c, 0x00001294, 0x000012d4, 0x000012ff,
-	0x00001324, 0x00001342, 0x0000136a, 0x00001398,
-	0x000013de, 0x00001406, 0x0000146c, 0x000014fb,
-	0x00001505, 0x00001521, 0x00001528, 0x0000152f,
-	0x0000153d, 0x00001544, 0x00001557, 0x0000155e,
-	0x00001568, 0x00001584, 0x00001594, 0x000015a4,
-	0x000015ab, 0x000015b2, 0x000015b9, 0x000015c0,
+	0x000011e2, 0x000011f5, 0x00001208, 0x00001212,
+	0x0000123a, 0x00001273, 0x00001295, 0x000012bd,
+	0x000012fd, 0x00001328, 0x0000134d, 0x0000136b,
+	0x00001393, 0x000013c1, 0x00001407, 0x0000142f,
+	0x00001495, 0x00001524, 0x0000152e, 0x0000154a,
+	0x00001551, 0x00001558, 0x00001566, 0x0000156d,
+	0x00001580, 0x00001587, 0x00001591, 0x000015ad,
+	0x000015bd, 0x000015cd, 0x000015d4, 0x000015db,
 	// Entry E0 - FF
-	0x000015f7, 0x00001601, 0x0000160b, 0x0000162f,
-	0x00001669, 0x0000168d, 0x0000169a, 0x000016a4,
-	0x000016b4, 0x000016c1, 0x000016dd, 0x00001799,
-	0x000017c4, 0x000017e3, 0x000017ea, 0x00001803,
-	0x0000185b, 0x00001871, 0x0000190f, 0x00001916,
-	0x00001941, 0x00001966, 0x00001970, 0x0000199e,
-	0x000019a5, 0x000019d9, 0x000019e9, 0x000019f9,
-	0x00001a06, 0x00001a16, 0x00001a20, 0x00001a30,
+	0x000015e2, 0x000015e9, 0x00001620, 0x0000162a,
+	0x00001634, 0x00001658, 0x00001692, 0x000016b6,
+	0x000016c3, 0x000016cd, 0x000016dd, 0x000016ea,
+	0x00001706, 0x000017c2, 0x000017ed, 0x0000180c,
+	0x00001813, 0x0000182c, 0x00001884, 0x0000189a,
+	0x00001938, 0x0000193f, 0x0000196a, 0x0000198f,
+	0x00001999, 0x000019c7, 0x000019ce, 0x00001a02,
+	0x00001a12, 0x00001a22, 0x00001a2f, 0x00001a3f,
 	// Entry 100 - 11F
-	0x00001a43, 0x00001a56, 0x00001a75, 0x00001a90,
-	0x00001a9d, 0x00001aaa, 0x00001ab7, 0x00001ac4,
-	0x00001ad1, 0x00001ae9, 0x00001af6, 0x00001b00,
-	0x00001b13, 0x00001b32, 0x00001b60, 0x00001b6d,
-	0x00001b7a, 0x00001b87, 0x00001b94, 0x00001bb2,
-	0x00001bd9, 0x00001bf2, 0x00001c14, 0x00001c1b,
-	0x00001c2b, 0x00001c44, 0x00001c66, 0x00001c8b,
-	0x00001ca4, 0x00001d00, 0x00001d2a, 0x00001d6a,
+	0x00001a49, 0x00001a59, 0x00001a6c, 0x00001a7f,
+	0x00001a9e, 0x00001ab9, 0x00001ac6, 0x00001ad3,
+	0x00001ae0, 0x00001aed, 0x00001afa, 0x00001b12,
+	0x00001b1f, 0x00001b29, 0x00001b3c, 0x00001b5b,
+	0x00001b89, 0x00001b96, 0x00001ba3, 0x00001bb0,
+	0x00001bbd, 0x00001bdb, 0x00001c02, 0x00001c1b,
+	0x00001c3d, 0x00001c44, 0x00001c54, 0x00001c6d,
+	0x00001c8f, 0x00001cb4, 0x00001ccd, 0x00001d29,
 	// Entry 120 - 13F
-	0x00001d8c, 0x00001dda, 0x00001e04, 0x00001e47,
-	0x00001e72, 0x00001ec3, 0x00001eca, 0x00001ee6,
-	0x00001efa, 0x00001f59, 0x00001f60, 0x00001f94,
-	0x00001fa7, 0x00001fc6, 0x00002021, 0x00002043,
-	0x0000208d, 0x0000209a, 0x000020dd, 0x0000211e,
-	0x00002137, 0x00002174, 0x00002181, 0x000021cd,
-	0x000021e6,
-} // Size: 1276 bytes
+	0x00001d53, 0x00001d93, 0x00001db5, 0x00001e03,
+	0x00001e2d, 0x00001e70, 0x00001e9b, 0x00001eec,
+	0x00001ef3, 0x00001f0f, 0x00001f23, 0x00001f82,
+	0x00001f89, 0x00001fbd, 0x00001fd0, 0x00001fef,
+	0x0000204a, 0x0000206c, 0x000020b6, 0x000020c3,
+	0x00002106, 0x00002147, 0x00002160, 0x0000219d,
+	0x000021aa, 0x000021f6, 0x0000220f,
+} // Size: 1284 bytes
 
-const ja_JPData string = "" + // Size: 8678 bytes
+const ja_JPData string = "" + // Size: 8719 bytes
 	"\x02バージョン：%[1]s\x02FRP バージョン：%[1]s\x02コンパイル日：%[1]s\x02すべてのファイル\x02設定ファイル" +
 	"\x02証明書ファイル\x02秘密鍵ファイル\x02パスワードの不一致\x02もう一度確認してください。\x02新しいバージョン！\x02約" +
 	"\x02更新をダウンロード\x02アップデートの確認\x02更新を確認する\x02コメントやバグの報告については、プロジェクトページにアクセスし" +
@@ -867,48 +869,48 @@ const ja_JPData string = "" + // Size: 8678 bytes
 	"\x02接続プールの数\x02最大ストリーム\x02ハートビート\x02間隔\x02タイムアウト\x02有効\x02無効\x02ホスト名\x02" +
 	"証明書\x02証明書ファイルを選択\x02証明書キー\x02証明書キーファイルを選択します\x02信頼できる CA\x02信頼できる CA " +
 	"ファイルを選択します\x02カスタムの先頭バイトを無効にする\x02システムCAを使用する\x02高度\x02送信元アドレス\x02多重化" +
-	"\x02ログイン失敗後に終了\x02起動時に自動起動を無効にする\x02従来のファイル形式を使用する\x02メタデータ\x02UDPパケットサイ" +
-	"ズ\x02ワイヤプロトコル\x02プロキシURL\x02証明書の検証をスキップする\x02トークンファイルが必要です。\x02設定はすでに存" +
-	"在します\x02設定名「%[1]s」はすでに存在します。\x02プロキシ変換が失敗したため、設定ファイルをアップグレードできません。プロキシ" +
-	"設定を確認して、もう一度試してください。\x0a\x0a不正なプロキシ: %[1]s\x02新しいプロキシ\x02プロキシの編集 - %[1" +
-	"]s\x02注釈\x02ランダム\x02タイプ\x02リクエストヘッダー\x02レスポンスヘッダー\x02役割\x02サーバ\x02ビジター" +
-	"\x02秘密鍵\x02ローカルアドレス\x02ローカルポート\x02リモートポート\x02ユーザーを許可する\x02バインドアドレス\x02バイ" +
-	"ンドポート\x02サーバー名\x02サーバーユーザー\x02サブドメイン\x02カスタムドメイン\x02URL ルーティング\x02マルチプ" +
-	"レクサ\x02ルートユーザー\x02クライアント\x02帯域幅\x02プロキシプロトコル\x02自動\x02既定値\x02トンネルを維持する" +
-	"\x02暗号化\x02圧縮\x02アシストアドレスを無効にする\x02代替\x02ミリ秒\x02リトライ回数\x02回/時間\x02再試行間隔" +
-	"\x02HTTP ユーザー\x02HTTP パスワード\x02ホストの書き換え\x02プラグイン\x02プラグイン名\x02Unix パス" +
-	"\x02Unix パスを選択\x02ローカルパス\x02ディレクトリリストのフォルダを選択します。\x02プレフィックスを削除\x02負荷平衡" +
-	"\x02グループ\x02グループ秘密鍵\x02健康診断\x02タイプ\x02タイムアウト\x02チェック間隔\x02失敗数\x02プロキシはすで" +
-	"に存在します\x02プロキシ名「%[1]s」はすでに存在します。\x02サービス名は必須です。\x02バインドポートは必須です。\x02ロー" +
-	"カルポートまたはプラグインが必要です。\x02ローカルアドレスは必須です。\x02ローカルパスは必須です。\x02Unix パスは必須です。" +
-	"\x02ローカルポートが無効です。\x02ヘルスチェックのURLは必須です。\x02プラグインは範囲ポートをサポートしていません。\x02無効な" +
-	"リモートポートです。\x02ローカル ポートの数はリモート ポートの数と同じである必要があります。\x02カスタム ドメインとサブドメインに" +
-	"は、これらのうち少なくとも 1 つが設定されている必要があります。\x02コピー\x02ログフォルダを開く\x02最新\x02項目\x02N" +
-	"AT タイプ\x02挙動\x02外部アドレス\x02はい\x02いいえ\x02公共のネットワーク\x02わからない\x02ランニング\x02停止" +
-	"\x02起動\x02停止\x02状態\x02サーバーへの接続は暗号化されています\x02始める\x02止まる\x02設定「%[1]s」を停止しま" +
-	"す\x02設定「%[1]s」を停止してもよろしいですか?\x02設定「%[1]s」を開始します\x02フォルダ\x02ポート\x02ポート開" +
-	"放\x02環境設定\x02マスターパスワード\x02パスワードを設定して、このプログラムへのアクセスを制限できます。\x0a次回このプログラ" +
-	"ムを使用するときに入力するよう求められます。\x02マスターパスワードを使用する\x02パスワードを変更する\x02言語\x02現在の表示言" +
-	"語は\x02変更を適用するには、プログラムを再起動する必要があります。\x02言語を選択する\x02その他の設定については、こちらをご覧くだ" +
-	"さい。\x0aアプリケーションの更新、初期デフォルト値などが含まれます。\x02設定\x02パスワードが解除されました。\x02新しいマスタ" +
-	"ーパスワード\x02再入力\x02パスワードが設定されています。\x02一般\x02アップデートを自動的にチェックする\x02デフォルト" +
-	"\x02ログレベル\x02ログ保持\x02マニュアル\x02識別子\x02サービス名\x02ファイル形式\x02プロキシの数\x02スタートアッ" +
-	"プの種類\x02%[1]d ファイル、%[2]s\x02TCP接続数\x02UDP接続数\x02起動時間\x02作成時間\x02修正時間" +
-	"\x02%[1]sのプロパティ\x02コピー値\x02エラー\x02クイック追加\x02リモートデスクトップ\x02リモートデスクトップを追加す" +
-	"る\x02VNCを追加\x02SSHを追加\x02Webを追加\x02FTPを追加\x02HTTP ファイルサーバー\x02HTTP ファイ" +
-	"ルサーバーの追加\x02プロキシサーバー\x02プロキシサーバーの追加\x02無効\x02ドメイン名\x02リモートアドレス\x02リモート" +
-	"アドレスを表示\x02アクセスアドレスのコピー\x02エラーメッセージ\x02この機能は、INI または TOML 形式のテキストのみをサポ" +
-	"ートします。\x02プロキシ「%[1]s」を削除します\x02プロキシ「%[1]s」を削除してもよろしいですか?\x02%[1]d 個のプロ" +
-	"キシを削除\x02これらの %[1]d 個のプロキシを削除してもよろしいですか?\x02プロキシ「%[1]s」を無効にする\x02プロキシ「" +
-	"%[1]s」を無効にしてもよろしいですか?\x02%[1]d 個のプロキシを無効にする\x02これらの %[1]d 個のプロキシを無効にしてもよ" +
-	"ろしいですか?\x02有効\x02パッシブポート範囲\x02FRP マネージャ\x02* バッチインポートをサポートします、1行に1つのリン" +
-	"クがあります。\x02準備\x02正しいURLリストを入力してください。\x02ダウンロード\x02パスワードを入力する\x02%[1]s " +
-	"を操作するには、管理パスワードを入力する必要があります。\x02管理者パスワードを入力\x02パスワードが正しくありません。 パスワード再入" +
-	"力。\x02無効入力\x02%.[1]f から %.[2]f までの数字を入力してください。\x02%[1]s から %[2]s までの数値" +
-	"を入力してください。\x02許容範囲外の数値\x02テキストが必要なパターンと一致しません。\x02選択必須\x02提供されたオプションのい" +
-	"ずれかを選択してください。\x02選択が必要です。"
+	"\x02ログイン失敗後に終了\x02起動時に自動起動を無効にする\x02従来のファイル形式を使用する\x02メタデータ\x02メトリクスサーバー" +
+	"\x02UDPパケットサイズ\x02ワイヤプロトコル\x02プロキシURL\x02証明書の検証をスキップする\x02リセット\x02トークンファ" +
+	"イルが必要です。\x02設定はすでに存在します\x02設定名「%[1]s」はすでに存在します。\x02プロキシ変換が失敗したため、設定ファイ" +
+	"ルをアップグレードできません。プロキシ設定を確認して、もう一度試してください。\x0a\x0a不正なプロキシ: %[1]s\x02新しいプロ" +
+	"キシ\x02プロキシの編集 - %[1]s\x02注釈\x02ランダム\x02タイプ\x02リクエストヘッダー\x02レスポンスヘッダー" +
+	"\x02役割\x02サーバ\x02ビジター\x02秘密鍵\x02ローカルアドレス\x02ローカルポート\x02リモートポート\x02ユーザーを許" +
+	"可する\x02バインドアドレス\x02バインドポート\x02サーバー名\x02サーバーユーザー\x02サブドメイン\x02カスタムドメイン" +
+	"\x02URL ルーティング\x02マルチプレクサ\x02ルートユーザー\x02クライアント\x02帯域幅\x02プロキシプロトコル\x02自動" +
+	"\x02既定値\x02トンネルを維持する\x02暗号化\x02圧縮\x02アシストアドレスを無効にする\x02代替\x02ミリ秒\x02リトライ" +
+	"回数\x02回/時間\x02再試行間隔\x02HTTP ユーザー\x02HTTP パスワード\x02ホストの書き換え\x02プラグイン" +
+	"\x02プラグイン名\x02Unix パス\x02Unix パスを選択\x02ローカルパス\x02ディレクトリリストのフォルダを選択します。" +
+	"\x02プレフィックスを削除\x02負荷平衡\x02グループ\x02グループ秘密鍵\x02健康診断\x02タイプ\x02タイムアウト\x02チェ" +
+	"ック間隔\x02失敗数\x02プロキシはすでに存在します\x02プロキシ名「%[1]s」はすでに存在します。\x02サービス名は必須です。" +
+	"\x02バインドポートは必須です。\x02ローカルポートまたはプラグインが必要です。\x02ローカルアドレスは必須です。\x02ローカルパスは必" +
+	"須です。\x02Unix パスは必須です。\x02ローカルポートが無効です。\x02ヘルスチェックのURLは必須です。\x02プラグインは範" +
+	"囲ポートをサポートしていません。\x02無効なリモートポートです。\x02ローカル ポートの数はリモート ポートの数と同じである必要がありま" +
+	"す。\x02カスタム ドメインとサブドメインには、これらのうち少なくとも 1 つが設定されている必要があります。\x02コピー\x02ログフ" +
+	"ォルダを開く\x02最新\x02項目\x02NAT タイプ\x02挙動\x02外部アドレス\x02はい\x02いいえ\x02公共のネットワー" +
+	"ク\x02わからない\x02ランニング\x02停止\x02起動\x02停止\x02状態\x02サーバーへの接続は暗号化されています\x02始" +
+	"める\x02止まる\x02設定「%[1]s」を停止します\x02設定「%[1]s」を停止してもよろしいですか?\x02設定「%[1]s」を開" +
+	"始します\x02フォルダ\x02ポート\x02ポート開放\x02環境設定\x02マスターパスワード\x02パスワードを設定して、このプログラ" +
+	"ムへのアクセスを制限できます。\x0a次回このプログラムを使用するときに入力するよう求められます。\x02マスターパスワードを使用する" +
+	"\x02パスワードを変更する\x02言語\x02現在の表示言語は\x02変更を適用するには、プログラムを再起動する必要があります。\x02言語を" +
+	"選択する\x02その他の設定については、こちらをご覧ください。\x0aアプリケーションの更新、初期デフォルト値などが含まれます。\x02設定" +
+	"\x02パスワードが解除されました。\x02新しいマスターパスワード\x02再入力\x02パスワードが設定されています。\x02一般\x02アッ" +
+	"プデートを自動的にチェックする\x02デフォルト\x02ログレベル\x02ログ保持\x02マニュアル\x02識別子\x02サービス名\x02" +
+	"ファイル形式\x02プロキシの数\x02スタートアップの種類\x02%[1]d ファイル、%[2]s\x02TCP接続数\x02UDP接続数" +
+	"\x02起動時間\x02作成時間\x02修正時間\x02%[1]sのプロパティ\x02コピー値\x02エラー\x02クイック追加\x02リモート" +
+	"デスクトップ\x02リモートデスクトップを追加する\x02VNCを追加\x02SSHを追加\x02Webを追加\x02FTPを追加\x02H" +
+	"TTP ファイルサーバー\x02HTTP ファイルサーバーの追加\x02プロキシサーバー\x02プロキシサーバーの追加\x02無効\x02ドメイ" +
+	"ン名\x02リモートアドレス\x02リモートアドレスを表示\x02アクセスアドレスのコピー\x02エラーメッセージ\x02この機能は、INI" +
+	" または TOML 形式のテキストのみをサポートします。\x02プロキシ「%[1]s」を削除します\x02プロキシ「%[1]s」を削除してもよろ" +
+	"しいですか?\x02%[1]d 個のプロキシを削除\x02これらの %[1]d 個のプロキシを削除してもよろしいですか?\x02プロキシ「%" +
+	"[1]s」を無効にする\x02プロキシ「%[1]s」を無効にしてもよろしいですか?\x02%[1]d 個のプロキシを無効にする\x02これらの " +
+	"%[1]d 個のプロキシを無効にしてもよろしいですか?\x02有効\x02パッシブポート範囲\x02FRP マネージャ\x02* バッチインポー" +
+	"トをサポートします、1行に1つのリンクがあります。\x02準備\x02正しいURLリストを入力してください。\x02ダウンロード\x02パス" +
+	"ワードを入力する\x02%[1]s を操作するには、管理パスワードを入力する必要があります。\x02管理者パスワードを入力\x02パスワード" +
+	"が正しくありません。 パスワード再入力。\x02無効入力\x02%.[1]f から %.[2]f までの数字を入力してください。\x02%[" +
+	"1]s から %[2]s までの数値を入力してください。\x02許容範囲外の数値\x02テキストが必要なパターンと一致しません。\x02選択必須" +
+	"\x02提供されたオプションのいずれかを選択してください。\x02選択が必要です。"
 
-var ko_KRIndex = []uint32{ // 313 elements
+var ko_KRIndex = []uint32{ // 315 elements
 	// Entry 0 - 1F
 	0x00000000, 0x0000000e, 0x00000020, 0x00000035,
 	0x00000043, 0x00000051, 0x00000062, 0x00000070,
@@ -946,61 +948,61 @@ var ko_KRIndex = []uint32{ // 313 elements
 	0x00000931, 0x0000095a, 0x0000097a, 0x00000984,
 	0x00000992, 0x0000099c, 0x000009b8, 0x000009de,
 	// Entry 80 - 9F
-	0x000009fd, 0x00000a0d, 0x00000a1f, 0x00000a36,
-	0x00000a44, 0x00000a68, 0x00000a8a, 0x00000aa9,
-	0x00000ae0, 0x00000b8d, 0x00000b9b, 0x00000bb4,
-	0x00000bbb, 0x00000bc8, 0x00000bcf, 0x00000bdd,
-	0x00000beb, 0x00000bf2, 0x00000bf9, 0x00000c03,
-	0x00000c0e, 0x00000c1c, 0x00000c2a, 0x00000c38,
-	0x00000c49, 0x00000c5a, 0x00000c6b, 0x00000c79,
-	0x00000c8a, 0x00000c9b, 0x00000cb6, 0x00000cc4,
+	0x000009fd, 0x00000a0d, 0x00000a1e, 0x00000a30,
+	0x00000a47, 0x00000a55, 0x00000a79, 0x00000a83,
+	0x00000aa5, 0x00000ac4, 0x00000afb, 0x00000ba8,
+	0x00000bb6, 0x00000bcf, 0x00000bd6, 0x00000be3,
+	0x00000bea, 0x00000bf8, 0x00000c06, 0x00000c0d,
+	0x00000c14, 0x00000c1e, 0x00000c29, 0x00000c37,
+	0x00000c45, 0x00000c53, 0x00000c64, 0x00000c75,
+	0x00000c86, 0x00000c94, 0x00000ca5, 0x00000cb6,
 	// Entry A0 - BF
-	0x00000cd4, 0x00000ce5, 0x00000cf5, 0x00000cff,
-	0x00000d16, 0x00000d1d, 0x00000d27, 0x00000d35,
-	0x00000d3f, 0x00000d46, 0x00000d61, 0x00000d68,
-	0x00000d72, 0x00000d83, 0x00000d8e, 0x00000d9f,
-	0x00000dae, 0x00000dc0, 0x00000dd4, 0x00000de1,
-	0x00000df5, 0x00000e01, 0x00000e14, 0x00000e22,
-	0x00000e5e, 0x00000e72, 0x00000e80, 0x00000e87,
-	0x00000e99, 0x00000ea7, 0x00000eae, 0x00000ebc,
+	0x00000cd1, 0x00000cdf, 0x00000cef, 0x00000d00,
+	0x00000d10, 0x00000d1a, 0x00000d31, 0x00000d38,
+	0x00000d42, 0x00000d50, 0x00000d5a, 0x00000d61,
+	0x00000d7c, 0x00000d83, 0x00000d8d, 0x00000d9e,
+	0x00000da9, 0x00000dba, 0x00000dc9, 0x00000ddb,
+	0x00000def, 0x00000dfc, 0x00000e10, 0x00000e1c,
+	0x00000e2f, 0x00000e3d, 0x00000e79, 0x00000e8d,
+	0x00000e9b, 0x00000ea2, 0x00000eb4, 0x00000ec2,
 	// Entry C0 - DF
-	0x00000ec3, 0x00000ed1, 0x00000ef3, 0x00000f2d,
-	0x00000f59, 0x00000f7e, 0x00000fb4, 0x00000fd6,
-	0x00000ff8, 0x00001018, 0x00001040, 0x00001066,
-	0x000010a2, 0x000010ca, 0x0000110c, 0x00001179,
-	0x00001180, 0x00001195, 0x0000119c, 0x000011a3,
-	0x000011ae, 0x000011b5, 0x000011c3, 0x000011c7,
-	0x000011d1, 0x000011e5, 0x000011f9, 0x00001203,
-	0x0000120d, 0x00001214, 0x0000121b, 0x00001222,
+	0x00000ec9, 0x00000ed7, 0x00000ede, 0x00000eec,
+	0x00000f0e, 0x00000f48, 0x00000f74, 0x00000f99,
+	0x00000fcf, 0x00000ff1, 0x00001013, 0x00001033,
+	0x0000105b, 0x00001081, 0x000010bd, 0x000010e5,
+	0x00001127, 0x00001194, 0x0000119b, 0x000011b0,
+	0x000011b7, 0x000011be, 0x000011c9, 0x000011d0,
+	0x000011de, 0x000011e2, 0x000011ec, 0x00001200,
+	0x00001214, 0x0000121e, 0x00001228, 0x0000122f,
 	// Entry E0 - FF
-	0x00001256, 0x0000125d, 0x00001264, 0x0000127a,
-	0x000012a6, 0x000012bc, 0x000012d0, 0x000012d7,
-	0x000012e5, 0x000012ec, 0x00001303, 0x000013bf,
-	0x000013dd, 0x000013f1, 0x000013f8, 0x00001410,
-	0x0000145c, 0x0000146a, 0x000014eb, 0x000014f2,
-	0x00001513, 0x0000152e, 0x00001545, 0x00001570,
-	0x0000157d, 0x0000159e, 0x000015a8, 0x000015b6,
-	0x000015c4, 0x000015ce, 0x000015d8, 0x000015e9,
+	0x00001236, 0x0000123d, 0x00001271, 0x00001278,
+	0x0000127f, 0x00001295, 0x000012c1, 0x000012d7,
+	0x000012eb, 0x000012f2, 0x00001300, 0x00001307,
+	0x0000131e, 0x000013da, 0x000013f8, 0x0000140c,
+	0x00001413, 0x0000142b, 0x00001477, 0x00001485,
+	0x00001506, 0x0000150d, 0x0000152e, 0x00001549,
+	0x00001560, 0x0000158b, 0x00001598, 0x000015b9,
+	0x000015c3, 0x000015d1, 0x000015df, 0x000015e9,
 	// Entry 100 - 11F
-	0x000015f7, 0x00001605, 0x00001613, 0x0000162a,
-	0x00001639, 0x00001648, 0x00001656, 0x00001664,
-	0x00001672, 0x0000167f, 0x0000168a, 0x00001691,
-	0x0000169f, 0x000016b3, 0x000016ce, 0x000016d9,
-	0x000016e4, 0x000016ef, 0x000016fa, 0x0000170d,
-	0x00001727, 0x00001738, 0x00001750, 0x00001757,
-	0x00001761, 0x0000176f, 0x00001784, 0x0000179c,
-	0x000017ad, 0x000017f3, 0x0000180c, 0x0000183b,
+	0x000015f3, 0x00001604, 0x00001612, 0x00001620,
+	0x0000162e, 0x00001645, 0x00001654, 0x00001663,
+	0x00001671, 0x0000167f, 0x0000168d, 0x0000169a,
+	0x000016a5, 0x000016ac, 0x000016ba, 0x000016ce,
+	0x000016e9, 0x000016f4, 0x000016ff, 0x0000170a,
+	0x00001715, 0x00001728, 0x00001742, 0x00001753,
+	0x0000176b, 0x00001772, 0x0000177c, 0x0000178a,
+	0x0000179f, 0x000017b7, 0x000017c8, 0x0000180e,
 	// Entry 120 - 13F
-	0x00001858, 0x0000188b, 0x000018aa, 0x000018df,
-	0x00001902, 0x0000193f, 0x00001946, 0x0000195e,
-	0x0000196c, 0x000019b5, 0x000019c3, 0x000019ec,
-	0x000019f9, 0x00001a0a, 0x00001a51, 0x00001a6c,
-	0x00001abf, 0x00001ad0, 0x00001b08, 0x00001b42,
-	0x00001b64, 0x00001b9d, 0x00001bab, 0x00001bde,
-	0x00001bf9,
-} // Size: 1276 bytes
+	0x00001827, 0x00001856, 0x00001873, 0x000018a6,
+	0x000018c5, 0x000018fa, 0x0000191d, 0x0000195a,
+	0x00001961, 0x00001979, 0x00001987, 0x000019d0,
+	0x000019de, 0x00001a07, 0x00001a14, 0x00001a25,
+	0x00001a6c, 0x00001a87, 0x00001ada, 0x00001aeb,
+	0x00001b23, 0x00001b5d, 0x00001b7f, 0x00001bb8,
+	0x00001bc6, 0x00001bf9, 0x00001c14,
+} // Size: 1284 bytes
 
-const ko_KRData string = "" + // Size: 7161 bytes
+const ko_KRData string = "" + // Size: 7188 bytes
 	"\x02버전: %[1]s\x02FRP 버전: %[1]s\x02빌드 날짜: %[1]s\x02모든 파일\x02구성 파일\x02인증서 " +
 	"파일\x02열쇠 파일\x02암호 불일치\x02확인하고 다시 시도해 주세요.\x02새로운 버전!\x02에 대한\x02업데이트 다" +
 	"운로드\x02업데이트 확인\x02업데이트 확인\x02의견을 보거나 버그를 보고하려면 프로젝트 페이지를 방문하세요:\x02FRP" +
@@ -1023,46 +1025,46 @@ const ko_KRData string = "" + // Size: 7161 bytes
 	"\x02폐쇄\x02호스트 이름\x02자격증\x02인증서 파일 선택\x02인증서 키\x02인증서 키 파일 선택\x02신뢰할 수 있는" +
 	" CA\x02신뢰할 수 있는 CA 파일 선택\x02맞춤 첫 번째 바이트 비활성화\x02시스템 CA를 사용하세요\x02고급의\x02" +
 	"소스 주소\x02다중화\x02로그인 실패 후 종료\x02부팅 시 자동 시작 비활성화\x02레거시 파일 형식 사용\x02메타데이" +
-	"터\x02UDP 패킷 크기\x02와이어 프로토콜\x02프록시 URL\x02인증서 확인을 건너뛰세요\x02토큰 파일이 필요합니다" +
-	".\x02구성이 이미 있습니다.\x02구성 이름 \x22%[1]s\x22 이(가) 이미 존재합니다.\x02프록시 변환 실패로 인해" +
-	" 구성 파일을 업그레이드할 수 없습니다. 프록시 구성을 확인하고 다시 시도하세요.\x0a\x0a잘못된 프록시: %[1]s\x02새" +
-	" 프록시\x02프록시 편집 - %[1]s\x02주석\x02무작위의\x02유형\x02요청 헤더\x02응답 헤더\x02역할\x02서버" +
-	"\x02방문객\x02비밀 키\x02지역 주소\x02로컬 포트\x02원격 포트\x02사용자 허용\x02바인드 주소\x02바인드 포트" +
-	"\x02서버 이름\x02서버 사용자\x02하위 도메인\x02사용자 정의 도메인\x02URL 라우팅\x02멀티플렉서\x02경로 사용" +
-	"자\x02클라이언트\x02대역폭\x02프록시 프로토콜\x02자동\x02기본값\x02터널 유지\x02암호화\x02압축\x02보조" +
-	" 주소 비활성화\x02폴백\x02밀리초\x02재시도 횟수\x02회/시간\x02재시도 간격\x02HTTP 사용자\x02HTTP 비밀" +
-	"번호\x02호스트 재작성\x02플러그인\x02플러그인 이름\x02Unix 경로\x02선택 Unix 경로\x02로컬 경로\x02" +
-	"디렉토리 목록에 대한 폴더를 선택하십시오.\x02스트립 접두사\x02부하 분산\x02그룹\x02그룹 비밀 키\x02건강 체크" +
-	"\x02유형\x02시간 초과\x02간격\x02실패 횟수\x02프록시가 이미 있습니다.\x02프록시 이름 \x22%[1]s\x22 " +
-	"이(가) 이미 존재합니다.\x02서비스 이름은 필수 항목입니다.\x02바인드 포트가 필요합니다.\x02로컬 포트 또는 플러그인" +
-	"이 필요합니다.\x02현지 주소가 필요합니다.\x02로컬 경로가 필요합니다.\x02Unix 경로가 필요합니다.\x02로컬 포트" +
-	"가 잘못되었습니다.\x02상태 확인 URL이 필요합니다.\x02플러그인은 범위 포트를 지원하지 않습니다.\x02원격 포트가 잘" +
-	"못되었습니다.\x02로컬 포트 수는 원격 포트 수와 동일해야 합니다.\x02사용자 정의 도메인 및 하위 도메인에는 이러한 세트" +
-	"가 하나 이상 있어야 합니다.\x02복사\x02로그 폴더 열기\x02최신\x02안건\x02NAT 유형\x02행실\x02외부 주" +
-	"소\x02예\x02아니요\x02공용 네트워크\x02알려지지 않은\x02달리기\x02중지됨\x02시작\x02멎는\x02상태" +
-	"\x02서버에 대한 연결이 암호화되었습니다\x02시작\x02중지\x02\x22%[1]s\x22 구성 중지\x02\x22%[1]s" +
-	"\x22 구성을 중지하시겠습니까?\x02구성 \x22%[1]s\x22 시작\x02로컬 디렉토리\x02포트\x02오픈 포트\x02옵" +
-	"션\x02마스터 비밀번호\x02이 프로그램에 대한 액세스를 제한하기 위해 암호를 설정할 수 있습니다.\x0a다음에 이 프로그램" +
-	"을 사용할 때 입력하라는 메시지가 표시됩니다.\x02마스터 비밀번호 사용\x02비밀번호 변경\x02언어\x02현재 표시 언어는" +
-	"\x02수정 사항을 적용하려면 프로그램을 재시작해야 합니다.\x02언어 선택\x02더 많은 설정은 여기에서 확인할 수 있습니다." +
-	"\x0a애플리케이션 업데이트, 기본값 등이 포함됩니다.\x02설정\x02암호가 제거되었습니다.\x02새 마스터 비밀번호\x02비밀" +
-	"번호 재입력\x02비밀번호가 설정되어 있습니다.\x02일반적인\x02자동으로 업데이트 확인\x02기본값\x02로그 수준\x02" +
-	"로그 보존\x02매뉴얼\x02식별자\x02서비스 이름\x02파일 형식\x02프록시 수\x02시작 유형\x02%[1]d개 파일," +
-	" %[2]s\x02TCP 연결 수\x02UDP 연결 수\x02시작 시간\x02창조 시간\x02수정 시간\x02%[1]s 속성" +
-	"\x02복사 값\x02오류\x02빠른 추가\x02원격 데스크탑\x02원격 데스크톱 추가\x02VNC 추가\x02SSH 추가\x02" +
-	"Web 추가\x02FTP 추가\x02HTTP 파일 서버\x02HTTP 파일 서버 추가\x02프록시 서버\x02프록시 서버 추가" +
-	"\x02폐쇄\x02도메인\x02원격 주소\x02원격 주소 표시\x02액세스 주소 복사\x02오류 메시지\x02이 기능은 INI 또" +
-	"는 TOML 형식의 텍스트만 지원합니다.\x02프록시 \x22%[1]s\x22 삭제\x02\x22%[1]s\x22 프록시를 삭" +
-	"제하시겠습니까?\x02%[1]d개의 프록시 삭제\x02%[1]d개의 프록시를 삭제하시겠습니까?\x02프록시 \x22%[1]s" +
-	"\x22 비활성화\x02\x22%[1]s\x22 프록시를 비활성화하시겠습니까?\x02%[1]d개의 프록시 비활성화\x02이 %[1" +
-	"]d개의 프록시를 비활성화하시겠습니까?\x02켜다\x02패시브 포트 범위\x02FRP 관리자\x02* 한 줄에 하나의 링크로 일괄" +
-	" 가져오기를 지원합니다.\x02준비가 된\x02올바른 URL 목록을 입력하세요.\x02다운로드\x02암호를 입력\x02%[1]s을" +
-	"(를) 작동하려면 관리 암호를 입력해야 합니다.\x02관리 비밀번호 입력\x02비밀번호가 올바르지 않습니다. 비밀번호를 다시 입력" +
-	"하세요.\x02잘못된 입력\x02%.[1]f에서 %.[2]f까지의 숫자를 입력하세요.\x02%[1]s에서 %[2]s 사이의 숫" +
-	"자를 입력하십시오.\x02허용 범위를 벗어난 숫자\x02텍스트가 필수 패턴과 일치하지 않습니다.\x02선택 필수\x02제공된 " +
-	"옵션 중 하나를 선택하십시오.\x02선택이 필요합니다."
+	"터\x02메트릭 서버\x02UDP 패킷 크기\x02와이어 프로토콜\x02프록시 URL\x02인증서 확인을 건너뛰세요\x02재설" +
+	"정\x02토큰 파일이 필요합니다.\x02구성이 이미 있습니다.\x02구성 이름 \x22%[1]s\x22 이(가) 이미 존재합니" +
+	"다.\x02프록시 변환 실패로 인해 구성 파일을 업그레이드할 수 없습니다. 프록시 구성을 확인하고 다시 시도하세요.\x0a" +
+	"\x0a잘못된 프록시: %[1]s\x02새 프록시\x02프록시 편집 - %[1]s\x02주석\x02무작위의\x02유형\x02요청 " +
+	"헤더\x02응답 헤더\x02역할\x02서버\x02방문객\x02비밀 키\x02지역 주소\x02로컬 포트\x02원격 포트\x02사" +
+	"용자 허용\x02바인드 주소\x02바인드 포트\x02서버 이름\x02서버 사용자\x02하위 도메인\x02사용자 정의 도메인" +
+	"\x02URL 라우팅\x02멀티플렉서\x02경로 사용자\x02클라이언트\x02대역폭\x02프록시 프로토콜\x02자동\x02기본값" +
+	"\x02터널 유지\x02암호화\x02압축\x02보조 주소 비활성화\x02폴백\x02밀리초\x02재시도 횟수\x02회/시간\x02재" +
+	"시도 간격\x02HTTP 사용자\x02HTTP 비밀번호\x02호스트 재작성\x02플러그인\x02플러그인 이름\x02Unix 경" +
+	"로\x02선택 Unix 경로\x02로컬 경로\x02디렉토리 목록에 대한 폴더를 선택하십시오.\x02스트립 접두사\x02부하 분" +
+	"산\x02그룹\x02그룹 비밀 키\x02건강 체크\x02유형\x02시간 초과\x02간격\x02실패 횟수\x02프록시가 이미 있" +
+	"습니다.\x02프록시 이름 \x22%[1]s\x22 이(가) 이미 존재합니다.\x02서비스 이름은 필수 항목입니다.\x02바인" +
+	"드 포트가 필요합니다.\x02로컬 포트 또는 플러그인이 필요합니다.\x02현지 주소가 필요합니다.\x02로컬 경로가 필요합니다" +
+	".\x02Unix 경로가 필요합니다.\x02로컬 포트가 잘못되었습니다.\x02상태 확인 URL이 필요합니다.\x02플러그인은 범위" +
+	" 포트를 지원하지 않습니다.\x02원격 포트가 잘못되었습니다.\x02로컬 포트 수는 원격 포트 수와 동일해야 합니다.\x02사용자" +
+	" 정의 도메인 및 하위 도메인에는 이러한 세트가 하나 이상 있어야 합니다.\x02복사\x02로그 폴더 열기\x02최신\x02안건" +
+	"\x02NAT 유형\x02행실\x02외부 주소\x02예\x02아니요\x02공용 네트워크\x02알려지지 않은\x02달리기\x02중지" +
+	"됨\x02시작\x02멎는\x02상태\x02서버에 대한 연결이 암호화되었습니다\x02시작\x02중지\x02\x22%[1]s" +
+	"\x22 구성 중지\x02\x22%[1]s\x22 구성을 중지하시겠습니까?\x02구성 \x22%[1]s\x22 시작\x02로컬 디" +
+	"렉토리\x02포트\x02오픈 포트\x02옵션\x02마스터 비밀번호\x02이 프로그램에 대한 액세스를 제한하기 위해 암호를 설정" +
+	"할 수 있습니다.\x0a다음에 이 프로그램을 사용할 때 입력하라는 메시지가 표시됩니다.\x02마스터 비밀번호 사용\x02비밀번" +
+	"호 변경\x02언어\x02현재 표시 언어는\x02수정 사항을 적용하려면 프로그램을 재시작해야 합니다.\x02언어 선택\x02더" +
+	" 많은 설정은 여기에서 확인할 수 있습니다.\x0a애플리케이션 업데이트, 기본값 등이 포함됩니다.\x02설정\x02암호가 제거되었" +
+	"습니다.\x02새 마스터 비밀번호\x02비밀번호 재입력\x02비밀번호가 설정되어 있습니다.\x02일반적인\x02자동으로 업데이" +
+	"트 확인\x02기본값\x02로그 수준\x02로그 보존\x02매뉴얼\x02식별자\x02서비스 이름\x02파일 형식\x02프록시 " +
+	"수\x02시작 유형\x02%[1]d개 파일, %[2]s\x02TCP 연결 수\x02UDP 연결 수\x02시작 시간\x02창조 " +
+	"시간\x02수정 시간\x02%[1]s 속성\x02복사 값\x02오류\x02빠른 추가\x02원격 데스크탑\x02원격 데스크톱 추" +
+	"가\x02VNC 추가\x02SSH 추가\x02Web 추가\x02FTP 추가\x02HTTP 파일 서버\x02HTTP 파일 서버 " +
+	"추가\x02프록시 서버\x02프록시 서버 추가\x02폐쇄\x02도메인\x02원격 주소\x02원격 주소 표시\x02액세스 주소 " +
+	"복사\x02오류 메시지\x02이 기능은 INI 또는 TOML 형식의 텍스트만 지원합니다.\x02프록시 \x22%[1]s\x22" +
+	" 삭제\x02\x22%[1]s\x22 프록시를 삭제하시겠습니까?\x02%[1]d개의 프록시 삭제\x02%[1]d개의 프록시를 삭제" +
+	"하시겠습니까?\x02프록시 \x22%[1]s\x22 비활성화\x02\x22%[1]s\x22 프록시를 비활성화하시겠습니까?" +
+	"\x02%[1]d개의 프록시 비활성화\x02이 %[1]d개의 프록시를 비활성화하시겠습니까?\x02켜다\x02패시브 포트 범위" +
+	"\x02FRP 관리자\x02* 한 줄에 하나의 링크로 일괄 가져오기를 지원합니다.\x02준비가 된\x02올바른 URL 목록을 입력" +
+	"하세요.\x02다운로드\x02암호를 입력\x02%[1]s을(를) 작동하려면 관리 암호를 입력해야 합니다.\x02관리 비밀번호 " +
+	"입력\x02비밀번호가 올바르지 않습니다. 비밀번호를 다시 입력하세요.\x02잘못된 입력\x02%.[1]f에서 %.[2]f까지의" +
+	" 숫자를 입력하세요.\x02%[1]s에서 %[2]s 사이의 숫자를 입력하십시오.\x02허용 범위를 벗어난 숫자\x02텍스트가 필수" +
+	" 패턴과 일치하지 않습니다.\x02선택 필수\x02제공된 옵션 중 하나를 선택하십시오.\x02선택이 필요합니다."
 
-var zh_CNIndex = []uint32{ // 313 elements
+var zh_CNIndex = []uint32{ // 315 elements
 	// Entry 0 - 1F
 	0x00000000, 0x0000000f, 0x00000022, 0x00000037,
 	0x00000044, 0x00000051, 0x0000005e, 0x0000006b,
@@ -1100,61 +1102,61 @@ var zh_CNIndex = []uint32{ // 313 elements
 	0x0000073a, 0x00000753, 0x00000763, 0x0000076a,
 	0x0000077a, 0x00000787, 0x000007a3, 0x000007b9,
 	// Entry 80 - 9F
-	0x000007cf, 0x000007d9, 0x000007e7, 0x000007f4,
-	0x000007ff, 0x00000812, 0x0000082e, 0x0000083e,
-	0x0000085f, 0x000008d6, 0x000008e3, 0x000008f8,
-	0x000008ff, 0x0000090c, 0x00000913, 0x0000091d,
-	0x00000927, 0x0000092e, 0x00000938, 0x00000942,
-	0x00000949, 0x00000956, 0x00000963, 0x00000970,
-	0x0000097d, 0x0000098a, 0x00000997, 0x000009a4,
-	0x000009b1, 0x000009bb, 0x000009cb, 0x000009d6,
+	0x000007cf, 0x000007d9, 0x000007e9, 0x000007f7,
+	0x00000804, 0x0000080f, 0x00000822, 0x00000829,
+	0x00000845, 0x00000855, 0x00000876, 0x000008ed,
+	0x000008fa, 0x0000090f, 0x00000916, 0x00000923,
+	0x0000092a, 0x00000934, 0x0000093e, 0x00000945,
+	0x0000094f, 0x00000959, 0x00000960, 0x0000096d,
+	0x0000097a, 0x00000987, 0x00000994, 0x000009a1,
+	0x000009ae, 0x000009bb, 0x000009c8, 0x000009d2,
 	// Entry A0 - BF
-	0x000009e0, 0x000009ed, 0x000009f7, 0x00000a04,
-	0x00000a11, 0x00000a18, 0x00000a1f, 0x00000a2c,
-	0x00000a39, 0x00000a46, 0x00000a65, 0x00000a6c,
-	0x00000a73, 0x00000a80, 0x00000a8b, 0x00000a98,
-	0x00000aa4, 0x00000ab0, 0x00000abc, 0x00000ac3,
-	0x00000ad0, 0x00000adc, 0x00000aef, 0x00000afc,
-	0x00000b2a, 0x00000b37, 0x00000b44, 0x00000b51,
-	0x00000b5e, 0x00000b6b, 0x00000b78, 0x00000b85,
+	0x000009e2, 0x000009ed, 0x000009f7, 0x00000a04,
+	0x00000a0e, 0x00000a1b, 0x00000a28, 0x00000a2f,
+	0x00000a36, 0x00000a43, 0x00000a50, 0x00000a5d,
+	0x00000a7c, 0x00000a83, 0x00000a8a, 0x00000a97,
+	0x00000aa2, 0x00000aaf, 0x00000abb, 0x00000ac7,
+	0x00000ad3, 0x00000ada, 0x00000ae7, 0x00000af3,
+	0x00000b06, 0x00000b13, 0x00000b41, 0x00000b4e,
+	0x00000b5b, 0x00000b68, 0x00000b75, 0x00000b82,
 	// Entry C0 - DF
-	0x00000b92, 0x00000b9f, 0x00000baf, 0x00000bd0,
-	0x00000bec, 0x00000c08, 0x00000c2d, 0x00000c49,
-	0x00000c65, 0x00000c81, 0x00000c9a, 0x00000cbb,
-	0x00000cda, 0x00000cf3, 0x00000d2d, 0x00000d67,
-	0x00000d6e, 0x00000d84, 0x00000d8b, 0x00000d92,
-	0x00000d9d, 0x00000da4, 0x00000db1, 0x00000db5,
-	0x00000db9, 0x00000dc0, 0x00000dc7, 0x00000dd4,
-	0x00000dde, 0x00000deb, 0x00000df8, 0x00000dff,
+	0x00000b8f, 0x00000b9c, 0x00000ba9, 0x00000bb6,
+	0x00000bc6, 0x00000be7, 0x00000c03, 0x00000c1f,
+	0x00000c44, 0x00000c60, 0x00000c7c, 0x00000c98,
+	0x00000cb1, 0x00000cd2, 0x00000cf1, 0x00000d0a,
+	0x00000d44, 0x00000d7e, 0x00000d85, 0x00000d9b,
+	0x00000da2, 0x00000da9, 0x00000db4, 0x00000dbb,
+	0x00000dc8, 0x00000dcc, 0x00000dd0, 0x00000dd7,
+	0x00000dde, 0x00000deb, 0x00000df5, 0x00000e02,
 	// Entry E0 - FF
-	0x00000e1e, 0x00000e25, 0x00000e2c, 0x00000e44,
-	0x00000e6b, 0x00000e83, 0x00000e90, 0x00000e97,
-	0x00000ea4, 0x00000eab, 0x00000eb5, 0x00000f23,
-	0x00000f33, 0x00000f40, 0x00000f47, 0x00000f5d,
-	0x00000f8e, 0x00000f9b, 0x00000ff4, 0x00000ffb,
-	0x0000100e, 0x0000101b, 0x00001028, 0x0000103b,
-	0x00001042, 0x00001055, 0x0000105f, 0x0000106c,
-	0x00001079, 0x00001080, 0x0000108a, 0x00001097,
+	0x00000e0f, 0x00000e16, 0x00000e35, 0x00000e3c,
+	0x00000e43, 0x00000e5b, 0x00000e82, 0x00000e9a,
+	0x00000ea7, 0x00000eae, 0x00000ebb, 0x00000ec2,
+	0x00000ecc, 0x00000f3a, 0x00000f4a, 0x00000f57,
+	0x00000f5e, 0x00000f74, 0x00000fa5, 0x00000fb2,
+	0x0000100b, 0x00001012, 0x00001025, 0x00001032,
+	0x0000103f, 0x00001052, 0x00001059, 0x0000106c,
+	0x00001076, 0x00001083, 0x00001090, 0x00001097,
 	// Entry 100 - 11F
-	0x000010a4, 0x000010b1, 0x000010be, 0x000010d6,
-	0x000010e4, 0x000010f2, 0x000010ff, 0x0000110c,
-	0x00001119, 0x00001126, 0x00001130, 0x00001137,
-	0x00001144, 0x00001151, 0x00001164, 0x0000116f,
-	0x0000117a, 0x00001185, 0x00001190, 0x000011a2,
-	0x000011bb, 0x000011cb, 0x000011e1, 0x000011e8,
-	0x000011ef, 0x000011fc, 0x0000120f, 0x00001222,
-	0x0000122f, 0x00001262, 0x0000127a, 0x000012a1,
+	0x000010a1, 0x000010ae, 0x000010bb, 0x000010c8,
+	0x000010d5, 0x000010ed, 0x000010fb, 0x00001109,
+	0x00001116, 0x00001123, 0x00001130, 0x0000113d,
+	0x00001147, 0x0000114e, 0x0000115b, 0x00001168,
+	0x0000117b, 0x00001186, 0x00001191, 0x0000119c,
+	0x000011a7, 0x000011b9, 0x000011d2, 0x000011e2,
+	0x000011f8, 0x000011ff, 0x00001206, 0x00001213,
+	0x00001226, 0x00001239, 0x00001246, 0x00001279,
 	// Entry 120 - 13F
-	0x000012b8, 0x000012e1, 0x000012f9, 0x00001320,
-	0x00001337, 0x00001360, 0x00001367, 0x0000137a,
-	0x00001388, 0x000013b5, 0x000013c2, 0x000013e3,
-	0x000013ea, 0x000013f7, 0x00001425, 0x00001438,
-	0x0000145a, 0x00001467, 0x00001499, 0x000014c9,
-	0x000014e2, 0x00001507, 0x00001511, 0x00001530,
-	0x00001540,
-} // Size: 1276 bytes
+	0x00001291, 0x000012b8, 0x000012cf, 0x000012f8,
+	0x00001310, 0x00001337, 0x0000134e, 0x00001377,
+	0x0000137e, 0x00001391, 0x0000139f, 0x000013cc,
+	0x000013d9, 0x000013fa, 0x00001401, 0x0000140e,
+	0x0000143c, 0x0000144f, 0x00001471, 0x0000147e,
+	0x000014b0, 0x000014e0, 0x000014f9, 0x0000151e,
+	0x00001528, 0x00001547, 0x00001557,
+} // Size: 1284 bytes
 
-const zh_CNData string = "" + // Size: 5440 bytes
+const zh_CNData string = "" + // Size: 5463 bytes
 	"\x02版本：%[1]s\x02FRP 版本：%[1]s\x02构建日期：%[1]s\x02所有文件\x02配置文件\x02证书文件\x02密钥" +
 	"文件\x02密码不匹配\x02请检查并重试。\x02发现更新！\x02关于\x02下载更新\x02正在检查更新\x02检查更新\x02如有任" +
 	"何意见或报告错误，请访问项目网址：\x02了解 FRP 软件配置文档，请访问 FRP 项目网址：\x02检查更新时出现错误。\x02当前没有" +
@@ -1172,37 +1174,38 @@ const zh_CNData string = "" + // Size: 5440 bytes
 	"\x02连接\x02协议\x02高级选项\x02参数\x02连接超时\x02保活周期\x02闲置超时\x02连接池数量\x02最大流数量\x02" +
 	"心跳\x02间隔\x02超时\x02开启\x02关闭\x02主机名称\x02证书文件\x02选择证书文件\x02密钥文件\x02选择证书密钥" +
 	"文件\x02受信任证书\x02选择受信任的证书\x02禁用自定义首字节\x02使用系统 CA\x02高级\x02使用源地址\x02多路复用" +
-	"\x02初次登录失败后退出\x02禁用开机自启动\x02使用旧文件格式\x02元数据\x02UDP 包大小\x02线路协议\x02代理 URL" +
-	"\x02跳过证书验证\x02必须填写令牌文件。\x02配置已存在\x02配置名「%[1]s」已存在。\x02由于代理转换失败，无法升级您的配置文" +
-	"件，请检查代理配置并重试。\x0a\x0a出错的代理：%[1]s\x02新建代理\x02编辑代理 - %[1]s\x02注释\x02随机名称" +
-	"\x02类型\x02请求头\x02响应头\x02角色\x02服务端\x02访问者\x02私钥\x02本地地址\x02本地端口\x02远程端口" +
-	"\x02允许用户\x02绑定地址\x02绑定端口\x02服务名称\x02服务用户\x02子域名\x02自定义域名\x02URL 路由\x02复用" +
-	"器\x02路由用户\x02客户端\x02带宽限流\x02代理协议\x02自动\x02默认\x02保持隧道\x02加密传输\x02压缩传输" +
-	"\x02禁用本地地址辅助连接\x02备用\x02毫秒\x02重试次数\x02次/小时\x02重试间隔\x02HTTP 用户\x02HTTP 密码" +
-	"\x02Host 替换\x02插件\x02插件名称\x02Unix 路径\x02选择 Unix 路径\x02本地路径\x02选择需要显示目录列表" +
-	"的文件夹。\x02移除前缀\x02负载均衡\x02分组名称\x02分组密钥\x02健康检查\x02检查类型\x02检查超时\x02检查周期" +
-	"\x02错误次数\x02代理已存在\x02代理名「%[1]s」已存在。\x02必须填写服务名称。\x02必须填写绑定端口。\x02必须填写本地端" +
-	"口或插件。\x02必须填写本地地址。\x02必须填写本地路径。\x02必须填写 Unix 路径。\x02无效的本地端口。\x02健康检查 U" +
-	"RL 为必填项。\x02插件不支持范围端口。\x02无效的远程端口。\x02本地端口的数量应与远程端口的数量相同。\x02自定义域名和子域名应至" +
-	"少填写其中之一。\x02复制\x02打开日志文件夹\x02最新\x02项目\x02NAT 类型\x02行为\x02外部地址\x02是\x02" +
-	"否\x02公网\x02未知\x02正在运行\x02已停止\x02正在启动\x02正在停止\x02状态\x02与服务器的连接已加密\x02启动" +
-	"\x02停止\x02停止配置「%[1]s」\x02确定要停止配置「%[1]s」吗？\x02启动配置「%[1]s」\x02本地目录\x02端口" +
-	"\x02打开端口\x02选项\x02主密码\x02您可以设置密码来限制访问此程序。\x0a在下次使用此程序时，您将被要求输入密码。\x02使用主" +
-	"密码\x02修改密码\x02语言\x02目前的显示语言\x02您必须重新启动程序才能应用修改。\x02选择语言\x02您可以在此处找到更多设" +
-	"置。\x0a包括应用程序更新、初始默认值等。\x02设置\x02密码已删除。\x02新主密码\x02确认密码\x02密码已设定。\x02通用" +
-	"\x02自动检查更新\x02默认值\x02日志级别\x02日志保留\x02手动\x02标识符\x02服务名称\x02文件格式\x02代理数量" +
-	"\x02启动类型\x02%[1]d 个文件，%[2]s\x02TCP 连接数\x02UDP 连接数\x02启动时间\x02创建时间\x02修改时" +
-	"间\x02%[1]s 属性\x02复制值\x02出错\x02快速添加\x02远程桌面\x02添加远程桌面\x02添加 VNC\x02添加 S" +
-	"SH\x02添加 Web\x02添加 FTP\x02HTTP 文件服务\x02添加 HTTP 文件服务\x02代理服务器\x02添加代理服务器" +
-	"\x02禁用\x02域名\x02远程地址\x02显示远程地址\x02复制访问地址\x02错误消息\x02此功能仅支持 INI 或 TOML 格式" +
-	"的文本。\x02删除代理「%[1]s」\x02确定要删除代理「%[1]s」吗？\x02删除 %[1]d 个代理\x02确定要删除这 %[1]" +
-	"d 个代理吗？\x02禁用代理「%[1]s」\x02确定要禁用代理「%[1]s」吗？\x02禁用 %[1]d 个代理\x02确定要禁用这 %[1" +
-	"]d 个代理吗？\x02启用\x02被动端口范围\x02FRP 管理器\x02* 支持批量导入，每行一个链接。\x02准备就绪\x02请输入正确" +
-	"的 URL 列表。\x02下载\x02输入密码\x02您必须输入管理密码来使用 %[1]s。\x02输入管理密码\x02密码错误。请重新输入" +
-	"。\x02输入无效\x02请输入一个从 %.[1]f 到 %.[2]f 的数字。\x02请输入一个从 %[1]s 到 %[2]s 的数字。" +
-	"\x02数值超出允许范围\x02文本与要求的模式不匹配。\x02必填项\x02请选择其中一个选项。\x02需要选择。"
+	"\x02初次登录失败后退出\x02禁用开机自启动\x02使用旧文件格式\x02元数据\x02指标服务器\x02UDP 包大小\x02线路协议" +
+	"\x02代理 URL\x02跳过证书验证\x02重置\x02必须填写令牌文件。\x02配置已存在\x02配置名「%[1]s」已存在。\x02由于" +
+	"代理转换失败，无法升级您的配置文件，请检查代理配置并重试。\x0a\x0a出错的代理：%[1]s\x02新建代理\x02编辑代理 - %[1" +
+	"]s\x02注释\x02随机名称\x02类型\x02请求头\x02响应头\x02角色\x02服务端\x02访问者\x02私钥\x02本地地址" +
+	"\x02本地端口\x02远程端口\x02允许用户\x02绑定地址\x02绑定端口\x02服务名称\x02服务用户\x02子域名\x02自定义域名" +
+	"\x02URL 路由\x02复用器\x02路由用户\x02客户端\x02带宽限流\x02代理协议\x02自动\x02默认\x02保持隧道\x02" +
+	"加密传输\x02压缩传输\x02禁用本地地址辅助连接\x02备用\x02毫秒\x02重试次数\x02次/小时\x02重试间隔\x02HTTP" +
+	" 用户\x02HTTP 密码\x02Host 替换\x02插件\x02插件名称\x02Unix 路径\x02选择 Unix 路径\x02本地路径" +
+	"\x02选择需要显示目录列表的文件夹。\x02移除前缀\x02负载均衡\x02分组名称\x02分组密钥\x02健康检查\x02检查类型\x02检" +
+	"查超时\x02检查周期\x02错误次数\x02代理已存在\x02代理名「%[1]s」已存在。\x02必须填写服务名称。\x02必须填写绑定端" +
+	"口。\x02必须填写本地端口或插件。\x02必须填写本地地址。\x02必须填写本地路径。\x02必须填写 Unix 路径。\x02无效的本地" +
+	"端口。\x02健康检查 URL 为必填项。\x02插件不支持范围端口。\x02无效的远程端口。\x02本地端口的数量应与远程端口的数量相同。" +
+	"\x02自定义域名和子域名应至少填写其中之一。\x02复制\x02打开日志文件夹\x02最新\x02项目\x02NAT 类型\x02行为\x02" +
+	"外部地址\x02是\x02否\x02公网\x02未知\x02正在运行\x02已停止\x02正在启动\x02正在停止\x02状态\x02与服务" +
+	"器的连接已加密\x02启动\x02停止\x02停止配置「%[1]s」\x02确定要停止配置「%[1]s」吗？\x02启动配置「%[1]s」" +
+	"\x02本地目录\x02端口\x02打开端口\x02选项\x02主密码\x02您可以设置密码来限制访问此程序。\x0a在下次使用此程序时，您将被" +
+	"要求输入密码。\x02使用主密码\x02修改密码\x02语言\x02目前的显示语言\x02您必须重新启动程序才能应用修改。\x02选择语言" +
+	"\x02您可以在此处找到更多设置。\x0a包括应用程序更新、初始默认值等。\x02设置\x02密码已删除。\x02新主密码\x02确认密码" +
+	"\x02密码已设定。\x02通用\x02自动检查更新\x02默认值\x02日志级别\x02日志保留\x02手动\x02标识符\x02服务名称" +
+	"\x02文件格式\x02代理数量\x02启动类型\x02%[1]d 个文件，%[2]s\x02TCP 连接数\x02UDP 连接数\x02启动时" +
+	"间\x02创建时间\x02修改时间\x02%[1]s 属性\x02复制值\x02出错\x02快速添加\x02远程桌面\x02添加远程桌面" +
+	"\x02添加 VNC\x02添加 SSH\x02添加 Web\x02添加 FTP\x02HTTP 文件服务\x02添加 HTTP 文件服务" +
+	"\x02代理服务器\x02添加代理服务器\x02禁用\x02域名\x02远程地址\x02显示远程地址\x02复制访问地址\x02错误消息\x02" +
+	"此功能仅支持 INI 或 TOML 格式的文本。\x02删除代理「%[1]s」\x02确定要删除代理「%[1]s」吗？\x02删除 %[1]" +
+	"d 个代理\x02确定要删除这 %[1]d 个代理吗？\x02禁用代理「%[1]s」\x02确定要禁用代理「%[1]s」吗？\x02禁用 %[1" +
+	"]d 个代理\x02确定要禁用这 %[1]d 个代理吗？\x02启用\x02被动端口范围\x02FRP 管理器\x02* 支持批量导入，每行一个" +
+	"链接。\x02准备就绪\x02请输入正确的 URL 列表。\x02下载\x02输入密码\x02您必须输入管理密码来使用 %[1]s。\x02" +
+	"输入管理密码\x02密码错误。请重新输入。\x02输入无效\x02请输入一个从 %.[1]f 到 %.[2]f 的数字。\x02请输入一个从" +
+	" %[1]s 到 %[2]s 的数字。\x02数值超出允许范围\x02文本与要求的模式不匹配。\x02必填项\x02请选择其中一个选项。\x02" +
+	"需要选择。"
 
-var zh_TWIndex = []uint32{ // 313 elements
+var zh_TWIndex = []uint32{ // 315 elements
 	// Entry 0 - 1F
 	0x00000000, 0x0000000f, 0x00000022, 0x00000037,
 	0x00000044, 0x00000051, 0x0000005e, 0x0000006b,
@@ -1240,61 +1243,61 @@ var zh_TWIndex = []uint32{ // 313 elements
 	0x00000740, 0x0000075c, 0x0000076c, 0x00000773,
 	0x00000786, 0x00000793, 0x000007af, 0x000007c5,
 	// Entry 80 - 9F
-	0x000007db, 0x000007e5, 0x000007f6, 0x00000803,
-	0x0000080e, 0x00000821, 0x0000083d, 0x0000084d,
-	0x0000086e, 0x000008e5, 0x000008f2, 0x00000907,
-	0x0000090e, 0x0000091b, 0x00000922, 0x0000092f,
-	0x0000093c, 0x00000943, 0x0000094d, 0x00000954,
-	0x0000095b, 0x00000968, 0x00000978, 0x00000988,
-	0x00000995, 0x000009a2, 0x000009b2, 0x000009c2,
-	0x000009d2, 0x000009dc, 0x000009e9, 0x000009f4,
+	0x000007db, 0x000007e5, 0x000007f5, 0x00000806,
+	0x00000813, 0x0000081e, 0x00000831, 0x00000838,
+	0x00000854, 0x00000864, 0x00000885, 0x000008fc,
+	0x00000909, 0x0000091e, 0x00000925, 0x00000932,
+	0x00000939, 0x00000946, 0x00000953, 0x0000095a,
+	0x00000964, 0x0000096b, 0x00000972, 0x0000097f,
+	0x0000098f, 0x0000099f, 0x000009ac, 0x000009b9,
+	0x000009c9, 0x000009d9, 0x000009e9, 0x000009f3,
 	// Entry A0 - BF
-	0x000009fe, 0x00000a0b, 0x00000a15, 0x00000a22,
-	0x00000a2f, 0x00000a36, 0x00000a3d, 0x00000a4a,
-	0x00000a57, 0x00000a64, 0x00000a83, 0x00000a8a,
-	0x00000a91, 0x00000a9e, 0x00000aa9, 0x00000ab6,
-	0x00000ac2, 0x00000ace, 0x00000ada, 0x00000ae1,
-	0x00000aee, 0x00000afa, 0x00000b0d, 0x00000b1a,
-	0x00000b48, 0x00000b55, 0x00000b62, 0x00000b6f,
-	0x00000b7c, 0x00000b89, 0x00000b96, 0x00000ba3,
+	0x00000a00, 0x00000a0b, 0x00000a15, 0x00000a22,
+	0x00000a2c, 0x00000a39, 0x00000a46, 0x00000a4d,
+	0x00000a54, 0x00000a61, 0x00000a6e, 0x00000a7b,
+	0x00000a9a, 0x00000aa1, 0x00000aa8, 0x00000ab5,
+	0x00000ac0, 0x00000acd, 0x00000ad9, 0x00000ae5,
+	0x00000af1, 0x00000af8, 0x00000b05, 0x00000b11,
+	0x00000b24, 0x00000b31, 0x00000b5f, 0x00000b6c,
+	0x00000b79, 0x00000b86, 0x00000b93, 0x00000ba0,
 	// Entry C0 - DF
-	0x00000bb0, 0x00000bbd, 0x00000bcd, 0x00000bee,
-	0x00000c0a, 0x00000c29, 0x00000c51, 0x00000c6d,
-	0x00000c89, 0x00000ca5, 0x00000cc1, 0x00000ce2,
-	0x00000d04, 0x00000d20, 0x00000d60, 0x00000d97,
-	0x00000d9e, 0x00000db4, 0x00000dbb, 0x00000dc2,
-	0x00000dcd, 0x00000dd4, 0x00000de1, 0x00000de5,
-	0x00000de9, 0x00000df6, 0x00000dfd, 0x00000e0a,
-	0x00000e14, 0x00000e21, 0x00000e2e, 0x00000e35,
+	0x00000bad, 0x00000bba, 0x00000bc7, 0x00000bd4,
+	0x00000be4, 0x00000c05, 0x00000c21, 0x00000c40,
+	0x00000c68, 0x00000c84, 0x00000ca0, 0x00000cbc,
+	0x00000cd8, 0x00000cf9, 0x00000d1b, 0x00000d37,
+	0x00000d77, 0x00000dae, 0x00000db5, 0x00000dcb,
+	0x00000dd2, 0x00000dd9, 0x00000de4, 0x00000deb,
+	0x00000df8, 0x00000dfc, 0x00000e00, 0x00000e0d,
+	0x00000e14, 0x00000e21, 0x00000e2b, 0x00000e38,
 	// Entry E0 - FF
-	0x00000e54, 0x00000e5b, 0x00000e62, 0x00000e7a,
-	0x00000ea1, 0x00000eb9, 0x00000ec6, 0x00000ed0,
-	0x00000ee0, 0x00000ee7, 0x00000ef1, 0x00000f5f,
-	0x00000f6f, 0x00000f7c, 0x00000f83, 0x00000f99,
-	0x00000fca, 0x00000fd7, 0x00001030, 0x00001037,
-	0x0000104a, 0x00001057, 0x00001064, 0x00001077,
-	0x0000107e, 0x00001091, 0x0000109b, 0x000010a8,
-	0x000010b5, 0x000010bc, 0x000010c6, 0x000010d3,
+	0x00000e45, 0x00000e4c, 0x00000e6b, 0x00000e72,
+	0x00000e79, 0x00000e91, 0x00000eb8, 0x00000ed0,
+	0x00000edd, 0x00000ee7, 0x00000ef7, 0x00000efe,
+	0x00000f08, 0x00000f76, 0x00000f86, 0x00000f93,
+	0x00000f9a, 0x00000fb0, 0x00000fe1, 0x00000fee,
+	0x00001047, 0x0000104e, 0x00001061, 0x0000106e,
+	0x0000107b, 0x0000108e, 0x00001095, 0x000010a8,
+	0x000010b2, 0x000010bf, 0x000010cc, 0x000010d3,
 	// Entry 100 - 11F
-	0x000010e0, 0x000010ed, 0x000010fa, 0x00001112,
-	0x00001120, 0x0000112e, 0x0000113b, 0x00001148,
-	0x00001155, 0x00001164, 0x0000116e, 0x00001175,
-	0x00001182, 0x0000118f, 0x000011a2, 0x000011ad,
-	0x000011b8, 0x000011c3, 0x000011ce, 0x000011e0,
-	0x000011f9, 0x00001209, 0x0000121f, 0x00001226,
-	0x0000122d, 0x0000123a, 0x0000124d, 0x00001260,
-	0x0000126d, 0x000012a0, 0x000012b8, 0x000012df,
+	0x000010dd, 0x000010ea, 0x000010f7, 0x00001104,
+	0x00001111, 0x00001129, 0x00001137, 0x00001145,
+	0x00001152, 0x0000115f, 0x0000116c, 0x0000117b,
+	0x00001185, 0x0000118c, 0x00001199, 0x000011a6,
+	0x000011b9, 0x000011c4, 0x000011cf, 0x000011da,
+	0x000011e5, 0x000011f7, 0x00001210, 0x00001220,
+	0x00001236, 0x0000123d, 0x00001244, 0x00001251,
+	0x00001264, 0x00001277, 0x00001284, 0x000012b7,
 	// Entry 120 - 13F
-	0x000012f6, 0x0000131f, 0x00001337, 0x0000135e,
-	0x00001375, 0x0000139e, 0x000013a5, 0x000013bb,
-	0x000013c9, 0x000013f6, 0x00001403, 0x00001424,
-	0x0000142b, 0x00001438, 0x00001466, 0x00001479,
-	0x0000149b, 0x000014a8, 0x000014da, 0x0000150a,
-	0x00001523, 0x00001548, 0x00001555, 0x00001574,
-	0x00001584,
-} // Size: 1276 bytes
+	0x000012cf, 0x000012f6, 0x0000130d, 0x00001336,
+	0x0000134e, 0x00001375, 0x0000138c, 0x000013b5,
+	0x000013bc, 0x000013d2, 0x000013e0, 0x0000140d,
+	0x0000141a, 0x0000143b, 0x00001442, 0x0000144f,
+	0x0000147d, 0x00001490, 0x000014b2, 0x000014bf,
+	0x000014f1, 0x00001521, 0x0000153a, 0x0000155f,
+	0x0000156c, 0x0000158b, 0x0000159b,
+} // Size: 1284 bytes
 
-const zh_TWData string = "" + // Size: 5508 bytes
+const zh_TWData string = "" + // Size: 5531 bytes
 	"\x02版本：%[1]s\x02FRP 版本：%[1]s\x02構建日期：%[1]s\x02所有檔案\x02配置檔案\x02憑證檔案\x02金鑰" +
 	"檔案\x02密碼不相符\x02請檢查並重試。\x02發現更新！\x02關於\x02下載更新\x02正在檢查更新\x02檢查更新\x02如有任" +
 	"何意見或錯誤回報，請前往專案網址：\x02了解 FRP 軟體配置手冊，請前往 FRP 專案網址：\x02檢查更新時出現錯誤。\x02目前沒有" +
@@ -1312,35 +1315,35 @@ const zh_TWData string = "" + // Size: 5508 bytes
 	"\x02連線\x02協定\x02進階選項\x02參數\x02連線超時\x02保持週期\x02閒置超時\x02連接池數量\x02最大流數量\x02" +
 	"心跳\x02間隔\x02超時\x02開啟\x02關閉\x02主機名稱\x02憑證檔案\x02選擇憑證檔案\x02金鑰檔案\x02選擇憑證金鑰" +
 	"檔案\x02受信任憑證\x02選擇受信任的憑證\x02停用自訂第一位元組\x02使用系統 CA\x02進階\x02使用來源位址\x02多路復" +
-	"用\x02初次登錄失敗後退出\x02停用開機自啟動\x02使用舊檔案格式\x02元資料\x02UDP 封包大小\x02線路協定\x02代理 " +
-	"URL\x02跳過證書驗證\x02必須填寫權杖檔案。\x02配置已存在\x02配置名「%[1]s」已存在。\x02由於代理轉換失敗，無法升級您的" +
-	"配置檔案，請檢查代理配置並重試。\x0a\x0a出錯的代理：%[1]s\x02新增代理\x02編輯代理 - %[1]s\x02註解\x02隨" +
-	"機名稱\x02類型\x02請求表頭\x02回應表頭\x02角色\x02伺服器\x02訪客\x02私鑰\x02本機位址\x02本機通訊埠" +
-	"\x02遠端通訊埠\x02允許帳號\x02綁定位址\x02綁定通訊埠\x02伺服器名稱\x02伺服器帳號\x02子域名\x02自定域名\x02U" +
-	"RL 路由\x02復用器\x02路由帳號\x02客戶端\x02頻寬限制\x02代理協定\x02自動\x02預設\x02通道保持\x02加密傳輸" +
-	"\x02壓縮傳輸\x02停用本地位址輔助連接\x02備用\x02毫秒\x02重試次數\x02次/小時\x02重試間隔\x02HTTP 帳號" +
-	"\x02HTTP 密碼\x02Host 替換\x02外掛\x02外掛名稱\x02Unix 路徑\x02選擇 Unix 路徑\x02本機路徑" +
-	"\x02選擇需要顯示目錄列表的資料夾。\x02移除前綴\x02負載平衡\x02分組名稱\x02分組金鑰\x02健康檢查\x02檢查類型\x02檢" +
-	"查超時\x02檢查週期\x02錯誤次數\x02代理已存在\x02代理名「%[1]s」已存在。\x02必須填寫服務名稱。\x02必須填寫綁定通" +
-	"訊埠。\x02必須填寫本機通訊埠或外掛。\x02必須填寫本機位址。\x02必須填寫本機路徑。\x02必須填寫 Unix 路徑。\x02無效的" +
-	"本機通訊埠。\x02健康檢查 URL 為必填項。\x02外掛不支援範圍通訊埠。\x02無效的遠端通訊埠。\x02本機通訊埠的數量應與遠端通訊" +
-	"埠的數量相同。\x02自訂網域和子網域應至少填寫其中之一。\x02複製\x02打開日誌資料夾\x02最新\x02項目\x02NAT 類型" +
-	"\x02行為\x02外部位址\x02是\x02否\x02公共網路\x02未知\x02正在執行\x02已停止\x02正在啟動\x02正在停止" +
-	"\x02狀態\x02與伺服器的連線已加密\x02啟動\x02停止\x02停止配置「%[1]s」\x02確定要停止配置「%[1]s」嗎？\x02啟" +
-	"動配置「%[1]s」\x02本機目錄\x02通訊埠\x02打開通訊埠\x02選項\x02主密碼\x02您可以設定密碼來限制前往此程式。" +
-	"\x0a在下次使用此程式時，您將被要求輸入密碼。\x02使用主密碼\x02修改密碼\x02語言\x02目前的顯示語言\x02您必須重新啟動程式才" +
-	"能套用修改。\x02選擇語言\x02您可以在此處找到更多設定。\x0a包括應用程式更新、初始預設值等。\x02設定\x02密碼已刪除。" +
-	"\x02新主密碼\x02確認密碼\x02密碼已設定。\x02通用\x02自動檢查更新\x02預設值\x02日誌等級\x02日誌保留\x02手動" +
-	"\x02識別符\x02服務名稱\x02檔案格式\x02代理數量\x02啟動類型\x02%[1]d 個文件，%[2]s\x02TCP 連線數" +
-	"\x02UDP 連線數\x02啟動日期\x02建立日期\x02修改日期\x02%[1]s - 內容\x02複製值\x02出錯\x02快速添加" +
-	"\x02遠端桌面\x02添加遠端桌面\x02添加 VNC\x02添加 SSH\x02添加 Web\x02添加 FTP\x02HTTP 檔案服務" +
-	"\x02添加 HTTP 檔案服務\x02代理伺服器\x02添加代理伺服器\x02停用\x02域名\x02遠端位址\x02顯示遠端位址\x02複製" +
-	"存取位址\x02錯誤訊息\x02此功能僅支援 INI 或 TOML 格式的文字。\x02刪除代理「%[1]s」\x02確定要刪除代理「%[1" +
-	"]s」嗎？\x02刪除 %[1]d 個代理\x02確定要刪除這 %[1]d 個代理嗎？\x02停用代理「%[1]s」\x02確定要停用代理「%[" +
-	"1]s」嗎？\x02停用 %[1]d 個代理\x02確定要停用這 %[1]d 個代理嗎？\x02啟用\x02被動通訊埠範圍\x02FRP 管理器" +
-	"\x02* 支援批量導入，每行一個連結。\x02準備就緒\x02請輸入正確的 URL 列表。\x02下載\x02輸入密碼\x02您必須輸入管理密" +
-	"碼來使用 %[1]s。\x02輸入管理密碼\x02密碼錯誤。請重新輸入。\x02輸入無效\x02請輸入一個從 %.[1]f 到 %.[2]f" +
-	" 的數字。\x02請輸入一個從 %[1]s 到 %[2]s 的數字。\x02數值超出許可範圍\x02文字與要求的模式不相符。\x02必填項目" +
-	"\x02請選擇其中一個選項。\x02必需選擇。"
+	"用\x02初次登錄失敗後退出\x02停用開機自啟動\x02使用舊檔案格式\x02元資料\x02指標伺服器\x02UDP 封包大小\x02線路" +
+	"協定\x02代理 URL\x02跳過證書驗證\x02重設\x02必須填寫權杖檔案。\x02配置已存在\x02配置名「%[1]s」已存在。" +
+	"\x02由於代理轉換失敗，無法升級您的配置檔案，請檢查代理配置並重試。\x0a\x0a出錯的代理：%[1]s\x02新增代理\x02編輯代理 -" +
+	" %[1]s\x02註解\x02隨機名稱\x02類型\x02請求表頭\x02回應表頭\x02角色\x02伺服器\x02訪客\x02私鑰\x02本" +
+	"機位址\x02本機通訊埠\x02遠端通訊埠\x02允許帳號\x02綁定位址\x02綁定通訊埠\x02伺服器名稱\x02伺服器帳號\x02子域" +
+	"名\x02自定域名\x02URL 路由\x02復用器\x02路由帳號\x02客戶端\x02頻寬限制\x02代理協定\x02自動\x02預設" +
+	"\x02通道保持\x02加密傳輸\x02壓縮傳輸\x02停用本地位址輔助連接\x02備用\x02毫秒\x02重試次數\x02次/小時\x02重試" +
+	"間隔\x02HTTP 帳號\x02HTTP 密碼\x02Host 替換\x02外掛\x02外掛名稱\x02Unix 路徑\x02選擇 Uni" +
+	"x 路徑\x02本機路徑\x02選擇需要顯示目錄列表的資料夾。\x02移除前綴\x02負載平衡\x02分組名稱\x02分組金鑰\x02健康檢查" +
+	"\x02檢查類型\x02檢查超時\x02檢查週期\x02錯誤次數\x02代理已存在\x02代理名「%[1]s」已存在。\x02必須填寫服務名稱。" +
+	"\x02必須填寫綁定通訊埠。\x02必須填寫本機通訊埠或外掛。\x02必須填寫本機位址。\x02必須填寫本機路徑。\x02必須填寫 Unix 路" +
+	"徑。\x02無效的本機通訊埠。\x02健康檢查 URL 為必填項。\x02外掛不支援範圍通訊埠。\x02無效的遠端通訊埠。\x02本機通訊埠" +
+	"的數量應與遠端通訊埠的數量相同。\x02自訂網域和子網域應至少填寫其中之一。\x02複製\x02打開日誌資料夾\x02最新\x02項目" +
+	"\x02NAT 類型\x02行為\x02外部位址\x02是\x02否\x02公共網路\x02未知\x02正在執行\x02已停止\x02正在啟動" +
+	"\x02正在停止\x02狀態\x02與伺服器的連線已加密\x02啟動\x02停止\x02停止配置「%[1]s」\x02確定要停止配置「%[1]s" +
+	"」嗎？\x02啟動配置「%[1]s」\x02本機目錄\x02通訊埠\x02打開通訊埠\x02選項\x02主密碼\x02您可以設定密碼來限制前" +
+	"往此程式。\x0a在下次使用此程式時，您將被要求輸入密碼。\x02使用主密碼\x02修改密碼\x02語言\x02目前的顯示語言\x02您必須" +
+	"重新啟動程式才能套用修改。\x02選擇語言\x02您可以在此處找到更多設定。\x0a包括應用程式更新、初始預設值等。\x02設定\x02密碼" +
+	"已刪除。\x02新主密碼\x02確認密碼\x02密碼已設定。\x02通用\x02自動檢查更新\x02預設值\x02日誌等級\x02日誌保留" +
+	"\x02手動\x02識別符\x02服務名稱\x02檔案格式\x02代理數量\x02啟動類型\x02%[1]d 個文件，%[2]s\x02TCP " +
+	"連線數\x02UDP 連線數\x02啟動日期\x02建立日期\x02修改日期\x02%[1]s - 內容\x02複製值\x02出錯\x02快" +
+	"速添加\x02遠端桌面\x02添加遠端桌面\x02添加 VNC\x02添加 SSH\x02添加 Web\x02添加 FTP\x02HTTP " +
+	"檔案服務\x02添加 HTTP 檔案服務\x02代理伺服器\x02添加代理伺服器\x02停用\x02域名\x02遠端位址\x02顯示遠端位址" +
+	"\x02複製存取位址\x02錯誤訊息\x02此功能僅支援 INI 或 TOML 格式的文字。\x02刪除代理「%[1]s」\x02確定要刪除代理" +
+	"「%[1]s」嗎？\x02刪除 %[1]d 個代理\x02確定要刪除這 %[1]d 個代理嗎？\x02停用代理「%[1]s」\x02確定要停" +
+	"用代理「%[1]s」嗎？\x02停用 %[1]d 個代理\x02確定要停用這 %[1]d 個代理嗎？\x02啟用\x02被動通訊埠範圍" +
+	"\x02FRP 管理器\x02* 支援批量導入，每行一個連結。\x02準備就緒\x02請輸入正確的 URL 列表。\x02下載\x02輸入密碼" +
+	"\x02您必須輸入管理密碼來使用 %[1]s。\x02輸入管理密碼\x02密碼錯誤。請重新輸入。\x02輸入無效\x02請輸入一個從 %.[1]" +
+	"f 到 %.[2]f 的數字。\x02請輸入一個從 %[1]s 到 %[2]s 的數字。\x02數值超出許可範圍\x02文字與要求的模式不相符。" +
+	"\x02必填項目\x02請選擇其中一個選項。\x02必需選擇。"
 
-	// Total table size 47257 bytes (46KiB); checksum: 17BD8A53
+	// Total table size 47472 bytes (46KiB); checksum: D619908A

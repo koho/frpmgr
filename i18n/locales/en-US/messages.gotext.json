@@ -1034,6 +1034,13 @@
             "fuzzy": true
         },
         {
+            "id": "Metrics Server",
+            "message": "Metrics Server",
+            "translation": "Metrics Server",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
             "id": "UDP Packet Size",
             "message": "UDP Packet Size",
             "translation": "UDP Packet Size",
@@ -1058,6 +1065,13 @@
             "id": "Skip certificate verification",
             "message": "Skip certificate verification",
             "translation": "Skip certificate verification",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "Reset",
+            "message": "Reset",
+            "translation": "Reset",
             "translatorComment": "Copied from source.",
             "fuzzy": true
         },

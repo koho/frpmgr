@@ -80,6 +80,16 @@ func ClientCommonFromV1(c *v1.ClientCommonConfig) (r ClientCommon) {
 		r.AdminTLS = *c.WebServer.TLS
 	}
 
+	// Metrics
+	r.MetricsServerAddr = c.MetricsServer.Addr
+	r.MetricsServerPort = c.MetricsServer.Port
+	r.MetricsServerUser = c.MetricsServer.User
+	r.MetricsServerPassword = c.MetricsServer.Password
+	r.MetricsServerPprofEnable = c.MetricsServer.PprofEnable
+	if c.MetricsServer.TLS != nil {
+		r.MetricsServerTLS = *c.MetricsServer.TLS
+	}
+
 	// Transport
 	r.Protocol = c.Transport.Protocol
 	r.WireProtocol = c.Transport.WireProtocol
@@ -349,6 +359,18 @@ func ClientCommonToV1(c *ClientCommon) (r v1.ClientCommonConfig) {
 	}
 	if lo.IsNotEmpty(c.AdminTLS) {
 		r.WebServer.TLS = &c.AdminTLS
+	}
+
+	// Metrics
+	r.MetricsServer = v1.MetricsServerConfig{
+		Addr:        c.MetricsServerAddr,
+		Port:        c.MetricsServerPort,
+		User:        c.MetricsServerUser,
+		Password:    c.MetricsServerPassword,
+		PprofEnable: c.MetricsServerPprofEnable,
+	}
+	if lo.IsNotEmpty(c.MetricsServerTLS) {
+		r.MetricsServer.TLS = &c.MetricsServerTLS
 	}
 
 	// Transport

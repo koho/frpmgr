@@ -778,6 +778,11 @@
             "translation": "Metadatos"
         },
         {
+            "id": "Metrics Server",
+            "message": "Metrics Server",
+            "translation": "Servidor de métricas"
+        },
+        {
             "id": "UDP Packet Size",
             "message": "UDP Packet Size",
             "translation": "Tamaño del paquete UDP"
@@ -796,6 +801,11 @@
             "id": "Skip certificate verification",
             "message": "Skip certificate verification",
             "translation": "Omitir la verificación del certificado"
+        },
+        {
+            "id": "Reset",
+            "message": "Reset",
+            "translation": "Reajustar"
         },
         {
             "id": "Token file is required.",

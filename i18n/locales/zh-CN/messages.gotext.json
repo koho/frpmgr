@@ -778,6 +778,11 @@
             "translation": "元数据"
         },
         {
+            "id": "Metrics Server",
+            "message": "Metrics Server",
+            "translation": "指标服务器"
+        },
+        {
             "id": "UDP Packet Size",
             "message": "UDP Packet Size",
             "translation": "UDP 包大小"
@@ -796,6 +801,11 @@
             "id": "Skip certificate verification",
             "message": "Skip certificate verification",
             "translation": "跳过证书验证"
+        },
+        {
+            "id": "Reset",
+            "message": "Reset",
+            "translation": "重置"
         },
         {
             "id": "Token file is required.",
