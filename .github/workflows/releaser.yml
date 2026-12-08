@@ -91,7 +91,7 @@ jobs:
             bin/${{ matrix.architecture }}/actions.dll
 
       - name: Sign
-        uses: signpath/github-action-submit-signing-request@v1.2
+        uses: signpath/github-action-submit-signing-request@v3
         with:
           api-token: '${{ secrets.SIGNPATH_API_TOKEN }}'
           organization-id: '${{ secrets.SIGNPATH_ORGANIZATION_ID }}'
@@ -117,7 +117,7 @@ jobs:
           path: installer/build/${{ matrix.architecture }}/frpmgr.msi
 
       - name: Sign
-        uses: signpath/github-action-submit-signing-request@v1.2
+        uses: signpath/github-action-submit-signing-request@v3
         with:
           api-token: '${{ secrets.SIGNPATH_API_TOKEN }}'
           organization-id: '${{ secrets.SIGNPATH_ORGANIZATION_ID }}'
@@ -143,7 +143,7 @@ jobs:
           path: installer/build/${{ matrix.architecture }}/setup.exe
 
       - name: Sign
-        uses: signpath/github-action-submit-signing-request@v1.2
+        uses: signpath/github-action-submit-signing-request@v3
         with:
           api-token: '${{ secrets.SIGNPATH_API_TOKEN }}'
           organization-id: '${{ secrets.SIGNPATH_ORGANIZATION_ID }}'
