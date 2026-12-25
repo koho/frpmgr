@@ -23,8 +23,8 @@ github.com/envoyproxy/go-control-plane v0.9.4/go.mod h1:6rpuAdCZL397s3pYoYcLgu1m
 github.com/envoyproxy/protoc-gen-validate v0.1.0/go.mod h1:iSmxcyjqTsJpI2R4NaDN7+kN2VEUnK/pcBlmesArF7c=
 github.com/fatedier/frp v0.72.1 h1:vVBg8P1upRs18ADKZ2Lj2ZGGA3DS1oQTkTTfr2aBPSg=
 github.com/fatedier/frp v0.72.1/go.mod h1:YEcYmZOsc/2SStg19qnFoSR2gkabwjYRxSkRmlT2cuE=
-github.com/fatedier/golib v0.8.2 h1:02n2Dg7KJ7rR7p7n4/6hBUjaLQf2J7EiHYZQsgGTvww=
-github.com/fatedier/golib v0.8.2/go.mod h1:ArUGvPg2cOw/py2RAuBt46nNZH2VQ5Z70p109MAZpJw=
+github.com/fatedier/golib v0.8.3 h1:h412Y+U0SLjTly+/vd7pdo1/eGMB01dQ56ACKLE6peQ=
+github.com/fatedier/golib v0.8.3/go.mod h1:ArUGvPg2cOw/py2RAuBt46nNZH2VQ5Z70p109MAZpJw=
 github.com/fatedier/yamux v0.3.1 h1:YGPUI8iDLy5WEvibcTkrkKH+jqg9MhTfDppovpWCzKs=
 github.com/fatedier/yamux v0.3.1/go.mod h1:d4FtRDrC9sHvRpiDL6J5EnfjLhqzZZplHe5yToSn2Ac=
 github.com/fsnotify/fsnotify v1.10.1 h1:b0/UzAf9yR5rhf3RPm9gf3ehBPpf0oZKIjtpKrx59Ho=
