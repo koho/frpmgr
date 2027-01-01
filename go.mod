@@ -4,8 +4,8 @@ go 1.26.0
 
 require (
 	github.com/Microsoft/go-winio v0.6.2
-	github.com/fatedier/frp v0.72.1
-	github.com/fatedier/golib v0.8.2
+	github.com/fatedier/frp v0.73.0
+	github.com/fatedier/golib v0.8.5
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/lxn/walk v0.0.0-20210112085537-c389da54e794
 	github.com/lxn/win v0.0.0-20210218163916-a377121e959e
@@ -20,7 +20,7 @@ require (
 	github.com/Azure/go-ntlmssp v0.1.1 // indirect
 	github.com/armon/go-socks5 v0.0.0-20160902184237-e75332964ef5 // indirect
 	github.com/coreos/go-oidc/v3 v3.22.0 // indirect
-	github.com/fatedier/yamux v0.3.1 // indirect
+	github.com/fatedier/yamux v0.4.2 // indirect
 	github.com/go-jose/go-jose/v4 v4.1.9 // indirect
 	github.com/golang/snappy v0.0.4 // indirect
 	github.com/gorilla/mux v1.8.1 // indirect
